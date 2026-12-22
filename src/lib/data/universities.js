@@ -14582,6 +14582,2786 @@ export const universitiesData = {
             "Operation"
           ]
         }
+      },
+      "m-g-college-darbhanga": {
+        "name": "M.G. College, Darbhanga",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-b-j-college-bela-darbhanga": {
+        "name": "R.B.J. College, Bela, Darbhanga",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "l-c-s-college-darbhanga": {
+        "name": "L.C.S. College, Darbhanga",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "n-jha-mahila-college-laheriasarai": {
+        "name": "N. Jha Mahila College, Laheriasarai",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "bahera-college-bahera": {
+        "name": "Bahera College, Bahera",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "m-m-college-kadirabad": {
+        "name": "M.M. College, Kadirabad",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "m-m-t-m-college-darbhanga": {
+        "name": "M.M.T.M. College, Darbhanga",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "m-r-s-m-college-anandpur": {
+        "name": "M.R.S.M. College, Anandpur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "a-m-m-college-benipur": {
+        "name": "A.M.M. College, Benipur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "sati-bharat-college-parari": {
+        "name": "Sati-Bharat College, Parari",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "q-a-degree-college-jale": {
+        "name": "Q.A. Degree College, Jale",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "janta-degree-college-korthu": {
+        "name": "Janta Degree College, Korthu",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-k-mishra-college-chandauna": {
+        "name": "R.K. Mishra College, Chandauna",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "d-n-y-college-madhubani": {
+        "name": "D.N.Y. College, Madhubani",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "a-h-s-a-college-madhubani": {
+        "name": "A.H.S.A. College, Madhubani",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "p-d-k-j-college-andharatharhi": {
+        "name": "P.D.K.J. College, Andharatharhi",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "s-n-m-college-bhairav-sthan": {
+        "name": "S.N.M. College, Bhairav Sthan",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "p-l-m-college-jhanjharpur": {
+        "name": "P.L.M. College, Jhanjharpur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "s-m-j-college-khajedih": {
+        "name": "S.M.J. College, Khajedih",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "lutan-jha-college-nanaur": {
+        "name": "Lutan Jha College, Nanaur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-n-j-d-college-madhwarpur": {
+        "name": "R.N.J.D. College, Madhwarpur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "janaki-devi-gaurishankar-saraf-degree-mahila-college-jaynagar": {
+        "name": "Janaki Devi Gaurishankar Saraf Degree Mahila College, Jaynagar",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "hari-anand-college-akaur-benipatti": {
+        "name": "Hari Anand College, Akaur, Benipatti",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "s-k-college-thathiya-rosera": {
+        "name": "S.K. College, Thathiya, Rosera",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "k-s-r-college-sarairanjan": {
+        "name": "K.S.R. College, Sarairanjan",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "s-m-r-c-k-college-samastipur": {
+        "name": "S.M.R.C.K. College, Samastipur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "g-k-p-d-college-karpurigram": {
+        "name": "G.K.P.D. College, Karpurigram",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "sant-kabir-college-samastipur": {
+        "name": "Sant Kabir College, Samastipur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-l-s-r-m-d-college-shivajinagar": {
+        "name": "R.L.S.R.M.D. College, Shivajinagar",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "vidhi-mahavidyalaya-samastipur": {
+        "name": "Vidhi Mahavidyalaya, Samastipur",
+        "departments": {
+          "Law": [
+            "Civil Law",
+            "Criminal Law",
+            "Corporate Law"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "mahant-narayan-das-college-chandauli-ujiyarpur": {
+        "name": "Mahant Narayan Das College, Chandauli, Ujiyarpur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "chhattu-roy-college-kishanpur": {
+        "name": "Chhattu Roy College, Kishanpur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "baba-vishwanath-kedarnath-vimala-college-rampur-dudhpura": {
+        "name": "Baba Vishwanath Kedarnath Vimala College, Rampur Dudhpura",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "basudev-ram-kishor-choudhary-college-jitwarpur": {
+        "name": "Basudev Ram Kishor Choudhary College, Jitwarpur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "bhardwaj-college-sakarpura": {
+        "name": "Bhardwaj College, Sakarpura",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "rajmata-dr-sangeeta-roy-degree-college-barki-rajwa": {
+        "name": "Rajmata Dr. Sangeeta Roy Degree College, Barki Rajwa",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-c-s-s-college-bihat-begusarai": {
+        "name": "R.C.S.S. College, Bihat, Begusarai",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-b-s-college-teyai-begusarai": {
+        "name": "R.B.S. College, Teyai, Begusarai",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "r-k-a-law-college-begusarai": {
+        "name": "R.K.A. Law College, Begusarai",
+        "departments": {
+          "Law": [
+            "Civil Law",
+            "Criminal Law",
+            "Corporate Law"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
+      },
+      "mahant-ram-jiwan-das-college-vishnupur": {
+        "name": "Mahant Ram Jiwan Das College, Vishnupur",
+        "departments": {
+          "BA": [
+            "Arts",
+            "Home Science",
+            "HUMANITIES",
+            "Ancient indian history",
+            "Anthropology",
+            "Bojpuri",
+            "Economics",
+            "English",
+            "Geography",
+            "History",
+            "Political Science",
+            "Psychology",
+            "Sociology",
+            "Urdu",
+            "Maithili",
+            "Hindi",
+            "Sanskrit",
+            "Music",
+            "Rural Economics",
+            "Philosophy",
+            "AIAS",
+            "Persian",
+            "Pali",
+            "Budhist",
+            "PA",
+            "LSW"
+          ],
+          "BSc": [
+            "Physics",
+            "Chemistry",
+            "Mathematics",
+            "Statistics",
+            "Botany",
+            "Zoology",
+            "Microbiology",
+            "Biotechnology",
+            "Biochemistry",
+            "Computer Science",
+            "Data Science",
+            "Agriculture",
+            "Nursing",
+            "Forensic Science"
+          ],
+          "BCom": [
+            "Commerce",
+            "Accounting & Finance",
+            "Business Administration",
+            "Banking & Insurance",
+            "Taxation",
+            "Economics",
+            "Sales & Marketing",
+            "Computer Applications",
+            "Banking & Finance"
+          ],
+          "MCA": [
+            "MCA"
+          ],
+          "BCA": [
+            "BCA"
+          ],
+          "BBA": [
+            "Finance",
+            "Marketing",
+            "HR",
+            "Operation"
+          ]
+        }
       }
     }
   },

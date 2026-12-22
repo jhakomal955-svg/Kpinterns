@@ -86,9 +86,9 @@ const jsonLd = {
       ],
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+91-9204312848",
+        telephone: "+91-9201234828",
         contactType: "customer support",
-        email: "info@kpinterns.in",
+        email: "info@Kpinterns.com",
       },
     },
     {

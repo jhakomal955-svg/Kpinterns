@@ -47,7 +47,7 @@ export default function LoginPage() {
     } else {
       // 1. Separate checks for Email vs Phone to avoid stripping characters prematurely
       const isEmail = input.includes("@");
-      
+
       if (isEmail) {
         if (!validateEmailFormat(input)) {
           newErrors.emailOrPhone = "Please enter a valid email address";
@@ -170,11 +170,10 @@ export default function LoginPage() {
                 value={formData.emailOrPhone}
                 onChange={handleInputChange}
                 placeholder="Email, mobile or reg. no."
-                className={`w-full px-5 py-4 rounded-xl border-2 transition-all bg-bg-main font-poppins focus:outline-none focus:ring-2 focus:ring-brand-primary/20 ${
-                  errors.emailOrPhone
+                className={`w-full px-5 py-4 rounded-xl border-2 transition-all bg-bg-main font-poppins focus:outline-none focus:ring-2 focus:ring-brand-primary/20 ${errors.emailOrPhone
                     ? "border-red-500"
                     : "border-border-main focus:border-brand-primary"
-                }`}
+                  }`}
               />
               {errors.emailOrPhone && (
                 <p className="text-red-500 text-sm mt-2 font-medium">
@@ -203,11 +202,10 @@ export default function LoginPage() {
                   value={formData.password}
                   onChange={handleInputChange}
                   placeholder="Enter your password"
-                  className={`w-full px-5 py-4 rounded-xl border-2 transition-all bg-bg-main font-poppins focus:outline-none focus:ring-2 focus:ring-brand-primary/20 ${
-                    errors.password
+                  className={`w-full px-5 py-4 rounded-xl border-2 transition-all bg-bg-main font-poppins focus:outline-none focus:ring-2 focus:ring-brand-primary/20 ${errors.password
                       ? "border-red-500"
                       : "border-border-main focus:border-brand-primary"
-                  }`}
+                    }`}
                 />
                 <button
                   type="button"
@@ -304,10 +302,10 @@ export default function LoginPage() {
                 phone number. If your login or password reset does not work, write
                 to{" "}
                 <a
-                  href="mailto:info@kpinterns.in"
+                  href="mailto:info@Kpinterns.com"
                   className="font-bold underline"
                 >
-                  info@kpinterns.in
+                  info@Kpinterns.com
                 </a>{" "}
                 with your full name and your certificate or registration number,
                 and we will restore your access.
@@ -367,12 +365,12 @@ export default function LoginPage() {
           </div>
         </div>
       </div>
-      <SuccessAlertModal 
-        isOpen={showSuccessAlert} 
+      <SuccessAlertModal
+        isOpen={showSuccessAlert}
         onClose={() => {
           setShowSuccessAlert(false);
           router.push("/profile");
-        }} 
+        }}
         onAction={() => router.push("/profile")}
         title="Login Successful!"
         message="Welcome back! Redirecting you to your profile..."

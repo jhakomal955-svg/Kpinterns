@@ -455,7 +455,7 @@ export default function PartnerStudentPortalPage() {
           customPayload.leadId ||
           (typeof window !== "undefined"
             ? sessionStorage.getItem("kp_registration_lead_id") ||
-              localStorage.getItem("kp_registration_lead_id")
+            localStorage.getItem("kp_registration_lead_id")
             : "") ||
           "";
 
@@ -511,7 +511,7 @@ export default function PartnerStudentPortalPage() {
             try {
               sessionStorage.setItem("kp_registration_lead_id", data.leadId);
               localStorage.setItem("kp_registration_lead_id", data.leadId);
-            } catch (e) {}
+            } catch (e) { }
           }
         }
       } catch (err) {
@@ -775,14 +775,14 @@ export default function PartnerStudentPortalPage() {
         const internDeptStr = Array.isArray(intern.department)
           ? intern.department.join(" ").toLowerCase()
           : (intern.department || "").toLowerCase();
-        
+
         const titleStr = (intern.title || "").toLowerCase();
         const domainStr = (intern.domain || intern.category || "").toLowerCase();
 
         // Check keyword matches
         if (studentDeptNorm.includes("computer") || studentDeptNorm.includes("it") || studentDeptNorm.includes("software")) {
           deptMatch = internDeptStr.includes("computer") || internDeptStr.includes("it") || internDeptStr.includes("software") ||
-                      titleStr.includes("web") || titleStr.includes("python") || titleStr.includes("data") || titleStr.includes("java") || titleStr.includes("ai") || titleStr.includes("cyber") || domainStr.includes("tech");
+            titleStr.includes("web") || titleStr.includes("python") || titleStr.includes("data") || titleStr.includes("java") || titleStr.includes("ai") || titleStr.includes("cyber") || domainStr.includes("tech");
         } else if (studentDeptNorm.includes("mechanical") || studentDeptNorm.includes("auto")) {
           deptMatch = internDeptStr.includes("mechanical") || internDeptStr.includes("auto") || titleStr.includes("cad") || titleStr.includes("robotics") || titleStr.includes("design");
         } else if (studentDeptNorm.includes("civil")) {
@@ -1015,7 +1015,7 @@ export default function PartnerStudentPortalPage() {
                 try {
                   sessionStorage.setItem("kp_registration_completed", "true");
                   captureLeadData({ status: "Converted", force: true });
-                } catch (e) {}
+                } catch (e) { }
                 setEnrollmentSuccess({
                   studentName: studentForm.fullName,
                   internshipTitle: data.title,
@@ -1044,7 +1044,7 @@ export default function PartnerStudentPortalPage() {
         try {
           sessionStorage.setItem("kp_registration_completed", "true");
           captureLeadData({ status: "Converted", force: true });
-        } catch (e) {}
+        } catch (e) { }
         setEnrollmentSuccess({
           studentName: studentForm.fullName,
           internshipTitle: data.title || "Internship Program",
@@ -1076,93 +1076,93 @@ export default function PartnerStudentPortalPage() {
 
       {/* Overview Card matching kpinterns.in/register-process */}
       {!searchSuccess && !partnerStudent && !isNewStudent && (
-      <div className="max-w-3xl mx-auto bg-bg-card border border-border-main rounded-3xl p-6 sm:p-10 shadow-xl space-y-6 text-center">
-        <h2 className="text-lg sm:text-xl font-bold text-text-main">
-          Four short steps, about 5 minutes
-        </h2>
+        <div className="max-w-3xl mx-auto bg-bg-card border border-border-main rounded-3xl p-6 sm:p-10 shadow-xl space-y-6 text-center">
+          <h2 className="text-lg sm:text-xl font-bold text-text-main">
+            Four short steps, about 5 minutes
+          </h2>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
-          {[
-            { num: "1", label: "Your details" },
-            { num: "2", label: "College details" },
-            { num: "3", label: "Choose programme" },
-            { num: "4", label: "Review & pay" },
-          ].map((s) => (
-            <div
-              key={s.num}
-              className="flex items-center gap-2.5 rounded-2xl border border-border-main bg-bg-main px-3.5 py-3"
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+            {[
+              { num: "1", label: "Your details" },
+              { num: "2", label: "College details" },
+              { num: "3", label: "Choose programme" },
+              { num: "4", label: "Review & pay" },
+            ].map((s) => (
+              <div
+                key={s.num}
+                className="flex items-center gap-2.5 rounded-2xl border border-border-main bg-bg-main px-3.5 py-3"
+              >
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-primary text-xs font-extrabold text-white">
+                  {s.num}
+                </span>
+                <span className="text-xs sm:text-sm font-bold text-text-main leading-tight">
+                  {s.label}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          <div className="space-y-1">
+            <p className="text-base sm:text-lg font-bold text-text-main">
+              Training fees start from{" "}
+              <span className="text-emerald-500 font-extrabold">₹499</span>
+            </p>
+            <p className="text-xs text-text-muted">
+              You see the exact fee before you pay. Partner colleges may have their own rate.
+            </p>
+          </div>
+
+          <div className="space-y-3">
+            <button
+              type="button"
+              onClick={handleStartNewRegistration}
+              className="w-full sm:w-auto min-w-[200px] rounded-xl bg-brand-primary px-8 py-3.5 text-base font-extrabold text-white shadow-md hover:bg-brand-primary/90 transition-colors cursor-pointer"
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-primary text-xs font-extrabold text-white">
-                {s.num}
-              </span>
-              <span className="text-xs sm:text-sm font-bold text-text-main leading-tight">
-                {s.label}
-              </span>
+              Register
+            </button>
+            <p className="text-xs text-text-muted">
+              Already registered?{" "}
+              <Link href="/login" className="font-bold text-brand-primary hover:underline">
+                Log in
+              </Link>
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-border-main bg-bg-main p-4 text-left space-y-2.5">
+            <p className="text-xs font-bold text-text-main">
+              Need help with your registration?
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <a
+                href="https://whatsapp.com/channel/0029VbD99mRDJ6H8VJ0Jc417"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
+              >
+                WhatsApp channel
+              </a>
+              <a
+                href="tel:+919201234828"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
+              >
+                📞 +91 9201234828
+              </a>
+              <a
+                href="mailto:info@Kpinterns.com"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
+              >
+                ✉️ info@Kpinterns.com
+              </a>
             </div>
-          ))}
-        </div>
+          </div>
 
-        <div className="space-y-1">
-          <p className="text-base sm:text-lg font-bold text-text-main">
-            Training fees start from{" "}
-            <span className="text-emerald-500 font-extrabold">₹499</span>
-          </p>
           <p className="text-xs text-text-muted">
-            You see the exact fee before you pay. Partner colleges may have their own rate.
-          </p>
-        </div>
-
-        <div className="space-y-3">
-          <button
-            type="button"
-            onClick={handleStartNewRegistration}
-            className="w-full sm:w-auto min-w-[200px] rounded-xl bg-brand-primary px-8 py-3.5 text-base font-extrabold text-white shadow-md hover:bg-brand-primary/90 transition-colors cursor-pointer"
-          >
-            Register
-          </button>
-          <p className="text-xs text-text-muted">
-            Already registered?{" "}
-            <Link href="/login" className="font-bold text-brand-primary hover:underline">
-              Log in
+            College staff:{" "}
+            <Link href="/admin/auth/college-admin" className="font-bold text-brand-primary hover:underline">
+              sign in to look up a student by roll number
             </Link>
           </p>
         </div>
-
-        <div className="rounded-2xl border border-border-main bg-bg-main p-4 text-left space-y-2.5">
-          <p className="text-xs font-bold text-text-main">
-            Need help with your registration?
-          </p>
-          <div className="flex flex-wrap gap-2">
-            <a
-              href="https://whatsapp.com/channel/0029VbD99mRDJ6H8VJ0Jc417"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
-            >
-              WhatsApp channel
-            </a>
-            <a
-              href="tel:+919204312848"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
-            >
-              📞 +91 9204312848
-            </a>
-            <a
-              href="mailto:info@kpinterns.in"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
-            >
-              ✉️ info@kpinterns.in
-            </a>
-          </div>
-        </div>
-
-        <p className="text-xs text-text-muted">
-          College staff:{" "}
-          <Link href="/admin/auth/college-admin" className="font-bold text-brand-primary hover:underline">
-            sign in to look up a student by roll number
-          </Link>
-        </p>
-      </div>
       )}
 
       {/* Step Stepper Form for Partner / New Students */}
@@ -1170,9 +1170,8 @@ export default function PartnerStudentPortalPage() {
         <div className="max-w-4xl mx-auto space-y-6 animate-fadeIn">
           {/* Header Badge & Search Again Button */}
           <div className="bg-bg-card border-2 border-brand-primary/30 rounded-3xl p-6 sm:p-8 shadow-xl space-y-6 relative overflow-hidden">
-            <div className={`absolute top-0 right-0 font-bold text-xs px-4 py-1.5 rounded-bl-2xl uppercase tracking-wider ${
-              isNewStudent ? "bg-brand-primary text-white" : "bg-emerald-500 text-white"
-            }`}>
+            <div className={`absolute top-0 right-0 font-bold text-xs px-4 py-1.5 rounded-bl-2xl uppercase tracking-wider ${isNewStudent ? "bg-brand-primary text-white" : "bg-emerald-500 text-white"
+              }`}>
               {isNewStudent ? "✨ New Student Registration" : "✓ Pre-Approved Partner Student"}
             </div>
 
@@ -1207,33 +1206,30 @@ export default function PartnerStudentPortalPage() {
                         onClick={() => {
                           if (s.id < currentStep) setCurrentStep(s.id);
                         }}
-                        className={`w-10 h-10 rounded-2xl flex items-center justify-center font-bold text-sm transition-all duration-200 ${
-                          currentStep === s.id
-                            ? "bg-brand-primary text-white shadow-lg scale-110 ring-4 ring-brand-primary/20"
-                            : currentStep > s.id
+                        className={`w-10 h-10 rounded-2xl flex items-center justify-center font-bold text-sm transition-all duration-200 ${currentStep === s.id
+                          ? "bg-brand-primary text-white shadow-lg scale-110 ring-4 ring-brand-primary/20"
+                          : currentStep > s.id
                             ? "bg-emerald-500 text-white cursor-pointer"
                             : "bg-bg-main border-2 border-border-main text-text-muted cursor-not-allowed"
-                        }`}
+                          }`}
                       >
                         {currentStep > s.id ? "✓" : s.id}
                       </button>
                       <span
-                        className={`text-[11px] font-extrabold mt-1.5 whitespace-nowrap text-center hidden sm:block ${
-                          currentStep === s.id
-                            ? "text-brand-primary font-bold"
-                            : currentStep > s.id
+                        className={`text-[11px] font-extrabold mt-1.5 whitespace-nowrap text-center hidden sm:block ${currentStep === s.id
+                          ? "text-brand-primary font-bold"
+                          : currentStep > s.id
                             ? "text-emerald-500 font-bold"
                             : "text-text-muted font-medium"
-                        }`}
+                          }`}
                       >
                         {s.label}
                       </span>
                     </div>
                     {idx < 3 && (
                       <div
-                        className={`h-1 flex-1 mx-2 rounded-full transition-all duration-300 ${
-                          currentStep > s.id ? "bg-emerald-500" : "bg-border-main"
-                        }`}
+                        className={`h-1 flex-1 mx-2 rounded-full transition-all duration-300 ${currentStep > s.id ? "bg-emerald-500" : "bg-border-main"
+                          }`}
                       />
                     )}
                   </div>
@@ -1263,9 +1259,8 @@ export default function PartnerStudentPortalPage() {
                           if (errors.fullName) setErrors((prev) => ({ ...prev, fullName: null }));
                         }}
                         placeholder="Student Full Name"
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${
-                          errors.fullName ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${errors.fullName ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       />
                       {errors.fullName && (
                         <p className="text-red-500 text-xs font-bold mt-1">⚠️ {errors.fullName}</p>
@@ -1281,9 +1276,8 @@ export default function PartnerStudentPortalPage() {
                           setStudentForm({ ...studentForm, gender: e.target.value });
                           if (errors.gender) setErrors((prev) => ({ ...prev, gender: null }));
                         }}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.gender ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.gender ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       >
                         <option value="Male">Male</option>
                         <option value="Female">Female</option>
@@ -1306,9 +1300,8 @@ export default function PartnerStudentPortalPage() {
                           if (errors.parentName) setErrors((prev) => ({ ...prev, parentName: null }));
                         }}
                         placeholder="Father's / Mother's Name"
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${
-                          errors.parentName ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${errors.parentName ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       />
                       {errors.parentName && (
                         <p className="text-red-500 text-xs font-bold mt-1">⚠️ {errors.parentName}</p>
@@ -1330,9 +1323,8 @@ export default function PartnerStudentPortalPage() {
                             if (errors.password) setErrors((prev) => ({ ...prev, password: null }));
                           }}
                           placeholder="Set login password"
-                          className={`w-full px-4 py-3 pr-12 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${
-                            errors.password ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                          }`}
+                          className={`w-full px-4 py-3 pr-12 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${errors.password ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                            }`}
                         />
                         <button
                           type="button"
@@ -1381,13 +1373,12 @@ export default function PartnerStudentPortalPage() {
                             }
                           }}
                           placeholder="Enter your valid personal email (e.g. name@gmail.com)"
-                          className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${
-                            errors.email
-                              ? "border-red-500 focus:border-red-500"
-                              : partnerStudent || isEmailVerified
+                          className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${errors.email
+                            ? "border-red-500 focus:border-red-500"
+                            : partnerStudent || isEmailVerified
                               ? "border-emerald-500 bg-emerald-500/10"
                               : "border-border-main focus:border-brand-primary"
-                          }`}
+                            }`}
                         />
                       </div>
                     </div>
@@ -1410,9 +1401,8 @@ export default function PartnerStudentPortalPage() {
                         if (errors.phone) setErrors((prev) => ({ ...prev, phone: null }));
                       }}
                       placeholder="e.g. 9876543210"
-                      className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm font-mono ${
-                        errors.phone ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                      }`}
+                      className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm font-mono ${errors.phone ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                        }`}
                     />
                     {errors.phone && (
                       <p className="text-red-500 text-xs font-bold mt-1">⚠️ {errors.phone}</p>
@@ -1452,9 +1442,8 @@ export default function PartnerStudentPortalPage() {
                           handleUniversityChange(e);
                           if (errors.university) setErrors((prev) => ({ ...prev, university: null }));
                         }}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.university ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.university ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       >
                         <option value="">Select University</option>
                         {Object.entries(universitiesData).map(([key, univ]) => (
@@ -1482,9 +1471,8 @@ export default function PartnerStudentPortalPage() {
                               if (errors.university) setErrors((prev) => ({ ...prev, university: null }));
                             }}
                             placeholder="Enter your university name"
-                            className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${
-                              errors.university ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                            }`}
+                            className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${errors.university ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                              }`}
                           />
                         </div>
                       )}
@@ -1500,11 +1488,10 @@ export default function PartnerStudentPortalPage() {
                           if (errors.collegeName) setErrors((prev) => ({ ...prev, collegeName: null }));
                         }}
                         disabled={!studentForm.universityKey}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.collegeName
-                            ? "border-red-500 focus:border-red-500"
-                            : "border-border-main focus:border-brand-primary"
-                        } ${!studentForm.universityKey ? "opacity-50 cursor-not-allowed" : ""}`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.collegeName
+                          ? "border-red-500 focus:border-red-500"
+                          : "border-border-main focus:border-brand-primary"
+                          } ${!studentForm.universityKey ? "opacity-50 cursor-not-allowed" : ""}`}
                       >
                         <option value="">
                           {studentForm.universityKey ? "Select College" : "Select University first"}
@@ -1534,9 +1521,8 @@ export default function PartnerStudentPortalPage() {
                               if (errors.collegeName) setErrors((prev) => ({ ...prev, collegeName: null }));
                             }}
                             placeholder="Enter your college name"
-                            className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${
-                              errors.collegeName ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                            }`}
+                            className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm ${errors.collegeName ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                              }`}
                           />
                         </div>
                       )}
@@ -1554,9 +1540,8 @@ export default function PartnerStudentPortalPage() {
                           if (errors.registrationNumber) setErrors((prev) => ({ ...prev, registrationNumber: null }));
                         }}
                         placeholder="Registration No."
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-mono font-medium outline-none transition text-sm ${
-                          errors.registrationNumber ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-mono font-medium outline-none transition text-sm ${errors.registrationNumber ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       />
                       {errors.registrationNumber && (
                         <p className="text-red-500 text-xs font-bold mt-1">⚠️ {errors.registrationNumber}</p>
@@ -1575,9 +1560,8 @@ export default function PartnerStudentPortalPage() {
                           if (errors.rollNumber) setErrors((prev) => ({ ...prev, rollNumber: null }));
                         }}
                         placeholder="Roll Number"
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-mono font-medium outline-none transition text-sm ${
-                          errors.rollNumber ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-mono font-medium outline-none transition text-sm ${errors.rollNumber ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       />
                       {errors.rollNumber && (
                         <p className="text-red-500 text-xs font-bold mt-1">⚠️ {errors.rollNumber}</p>
@@ -1600,9 +1584,8 @@ export default function PartnerStudentPortalPage() {
                           if (errors.degree) setErrors((prev) => ({ ...prev, degree: null }));
                         }}
                         disabled={!studentForm.collegeKey && !studentForm.universityKey}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.degree ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        } ${!studentForm.collegeKey && !studentForm.universityKey ? "opacity-50 cursor-not-allowed" : ""}`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.degree ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          } ${!studentForm.collegeKey && !studentForm.universityKey ? "opacity-50 cursor-not-allowed" : ""}`}
                       >
                         <option value="">
                           {studentForm.collegeKey || studentForm.universityKey ? "Select Degree" : "Select University & College first"}
@@ -1626,9 +1609,8 @@ export default function PartnerStudentPortalPage() {
                           if (errors.department) setErrors((prev) => ({ ...prev, department: null }));
                         }}
                         disabled={!studentForm.degree}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.department ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        } ${!studentForm.degree ? "opacity-50 cursor-not-allowed" : ""}`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.department ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          } ${!studentForm.degree ? "opacity-50 cursor-not-allowed" : ""}`}
                       >
                         <option value="">
                           {studentForm.degree ? "Select Department" : "Select Degree first"}
@@ -1651,9 +1633,8 @@ export default function PartnerStudentPortalPage() {
                           setStudentForm({ ...studentForm, semester: e.target.value });
                           if (errors.semester) setErrors((prev) => ({ ...prev, semester: null }));
                         }}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.semester ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.semester ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       >
                         {SEMESTER_OPTIONS.map((sem) => (
                           <option key={sem} value={sem}>{sem} Semester</option>
@@ -1673,9 +1654,8 @@ export default function PartnerStudentPortalPage() {
                           setStudentForm({ ...studentForm, session: e.target.value });
                           if (errors.session) setErrors((prev) => ({ ...prev, session: null }));
                         }}
-                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${
-                          errors.session ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
-                        }`}
+                        className={`w-full px-4 py-3 bg-bg-card border-2 rounded-xl text-text-main font-medium outline-none transition text-sm cursor-pointer ${errors.session ? "border-red-500 focus:border-red-500" : "border-border-main focus:border-brand-primary"
+                          }`}
                       >
                         {SESSION_OPTIONS.map((ses) => (
                           <option key={ses} value={ses}>{ses}</option>
@@ -1770,14 +1750,13 @@ export default function PartnerStudentPortalPage() {
                               try {
                                 sessionStorage.setItem("kp_selected_internship_id", intern._id);
                                 localStorage.setItem("kp_selected_internship_id", intern._id);
-                              } catch (e) {}
+                              } catch (e) { }
                               if (errors.selectedInternship) setErrors((prev) => ({ ...prev, selectedInternship: null }));
                             }}
-                            className={`p-5 rounded-2xl border-2 cursor-pointer transition flex justify-between items-start ${
-                              isSelected
-                                ? "border-brand-primary bg-brand-primary/5 shadow-md scale-[1.01]"
-                                : "border-border-main bg-bg-card hover:border-brand-primary/50"
-                            }`}
+                            className={`p-5 rounded-2xl border-2 cursor-pointer transition flex justify-between items-start ${isSelected
+                              ? "border-brand-primary bg-brand-primary/5 shadow-md scale-[1.01]"
+                              : "border-border-main bg-bg-card hover:border-brand-primary/50"
+                              }`}
                           >
                             <div className="space-y-1 min-w-0 pr-4">
                               <div className="flex items-center gap-2">
@@ -1912,9 +1891,8 @@ export default function PartnerStudentPortalPage() {
                           value={studentForm.internshipStartDate || ""}
                           onChange={(e) => setStudentForm((prev) => ({ ...prev, internshipStartDate: e.target.value }))}
                           required
-                          className={`w-full sm:w-1/2 px-4 py-3 rounded-xl border-2 transition-all bg-bg-main focus:outline-none focus:border-brand-primary font-poppins text-text-main ${
-                            errors.internshipStartDate ? "border-red-500" : "border-border-main"
-                          }`}
+                          className={`w-full sm:w-1/2 px-4 py-3 rounded-xl border-2 transition-all bg-bg-main focus:outline-none focus:border-brand-primary font-poppins text-text-main ${errors.internshipStartDate ? "border-red-500" : "border-border-main"
+                            }`}
                         />
                         {errors.internshipStartDate && (
                           <p className="text-red-500 text-xs mt-1 font-medium">

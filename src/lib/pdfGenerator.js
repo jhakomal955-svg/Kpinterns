@@ -75,7 +75,7 @@ function resolvePublicAsset(fileName) {
         const match = files.find((f) => f.toLowerCase() === fileName.toLowerCase());
         if (match) return path.join(dir, match);
       }
-    } catch (_) {}
+    } catch (_) { }
   }
   return null;
 }
@@ -164,7 +164,7 @@ export async function generateOfferLetter(student, internship, verificationId) {
       const contactY = 40;
       const contactWidth = 255.28;
       // We can output a unified, beautiful multi-line right-aligned block:
-      const contactText = "Mob: +91 9204312848   |   Email: info@kpinterns.com\nAddress: Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201";
+      const contactText = "Mob: +91 9201234828   |   Email: info@kpinterns.com\nAddress: Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201";
 
       doc.font("Helvetica").fontSize(7.5).fillColor(mutedColor)
         .text(contactText, contactX, contactY, { align: "right", width: contactWidth, lineGap: 3 });
@@ -655,7 +655,7 @@ export async function generateNonTechnicalCertificate(student, program, type, ve
         .text("— ACPSK Technology PVT.LTD —", logoX + 41, logoY + 28);
 
       // Contact details (Top-Right)
-      const contactText = "Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201\nMob: +91 9204312848 | Email: info@kpinterns.com\nWeb: www.kpinterns.com";
+      const contactText = "Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201\nMob: +91 9201234828 | Email: info@kpinterns.com\nWeb: www.kpinterns.com";
       doc.font("Helvetica").fontSize(8).fillColor(mutedColor)
         .text(contactText, 300, 26, { align: "right", width: 260.28, lineGap: 2.5 });
 
@@ -1255,7 +1255,7 @@ export async function generatePaymentReceipt(student, details) {
 
       doc.font("Helvetica").fontSize(7.5).fillColor(mutedColor)
         .text(
-          "Mob: +91 9204312848   |   info@kpinterns.com\nSaraswati Nagar, Matsyagandha Road, Police Line\nSaharsa, Bihar \u2013 852201",
+          "Mob: +91 9201234828   |   info@kpinterns.com\nSaraswati Nagar, Matsyagandha Road, Police Line\nSaharsa, Bihar \u2013 852201",
           300, 40,
           { align: "right", width: 255.28, lineGap: 3 }
         );
@@ -1565,7 +1565,7 @@ export async function generateAttendanceCertificate(student, internship, verific
         const contactX = 300;
         const contactY = 40;
         const contactWidth = 255.28;
-        const contactText = "Mob: +91 9204312848   |   Email: info@kpinterns.com\nAddress: Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201";
+        const contactText = "Mob: +91 9201234828   |   Email: info@kpinterns.com\nAddress: Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201";
 
         doc.font("Helvetica").fontSize(7.5).fillColor(mutedColor)
           .text(contactText, contactX, contactY, { align: "right", width: contactWidth, lineGap: 3 });
@@ -2057,7 +2057,7 @@ export async function generateFilteredUsersPDF(users = [], activeFilters = {}) {
         const contactX = 300;
         const contactY = 22;
         const contactWidth = 260.28;
-        const contactText = "Mob: +91 9204312848   |   Email: info@kpinterns.com\nAddress: Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201";
+        const contactText = "Mob: +91 9201234828   |   Email: info@kpinterns.com\nAddress: Saraswati Nagar, Matsyagandha Road,\nPolice Line, Saharsa, Bihar - 852201";
 
         doc.font("Helvetica").fontSize(7).fillColor(mutedColor)
           .text(contactText, contactX, contactY, { align: "right", width: contactWidth, lineGap: 2 });

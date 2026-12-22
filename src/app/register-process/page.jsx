@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { normalizeDegree, getDepartmentsForDegree, getDepartmentsForCollegeAndDegree, getDegreesForUniversityAndCollege, DEGREE_LIST } from "@/lib/data/degreeDepartments";
 import InvalidEmailModal, { getEmailValidationError, validateEmailFormat } from "@/components/InvalidEmailModal";
 import CouponAlertModal from "@/components/CouponAlertModal";
@@ -1063,157 +1064,105 @@ export default function PartnerStudentPortalPage() {
       {/* Hero Banner */}
       <div className="max-w-4xl mx-auto text-center space-y-4">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-primary/10 border border-brand-primary/20 text-brand-primary font-bold text-xs sm:text-sm uppercase tracking-wider">
-          🎓 Partner College Student Portal
+          🎓 Student Registration
         </div>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-text-main leading-tight">
-          Fast-Track Internship Verification & Enrollment
+          Register for your training
         </h1>
         <p className="text-text-muted text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-          Registered with a partner college? Enter your <span className="font-semibold text-text-main">Roll Number</span> or <span className="font-semibold text-text-main">Registration Number</span> below to load your details instantly and start your internship.
+          This form is for students. Fill in your own details, pick your programme and pay online. Your offer letter and payment slip are sent to your email.
         </p>
       </div>
 
-      {/* Step 1: Search Box Container */}
-      <div className="max-w-3xl mx-auto bg-bg-card border-2 border-border-main rounded-3xl p-6 sm:p-8 shadow-xl space-y-6">
-        <h2 className="text-xl font-bold text-text-main flex items-center gap-3">
-          <span className="w-8 h-8 rounded-full bg-brand-primary text-white flex items-center justify-center text-sm font-bold">1</span>
-          Verify Your College Registration
+      {/* Overview Card matching kpinterns.in/register-process */}
+      {!searchSuccess && !partnerStudent && !isNewStudent && (
+      <div className="max-w-3xl mx-auto bg-bg-card border border-border-main rounded-3xl p-6 sm:p-10 shadow-xl space-y-6 text-center">
+        <h2 className="text-lg sm:text-xl font-bold text-text-main">
+          Four short steps, about 5 minutes
         </h2>
 
-        <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-3">
-          <input
-            type="text"
-            required
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Enter Registration No. or Roll No. (e.g. REG2026001)"
-            className="flex-1 px-5 py-4 bg-bg-main border-2 border-border-main rounded-2xl text-text-main font-mono text-base focus:border-brand-primary focus:ring-4 focus:ring-brand-primary/10 outline-none transition"
-          />
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+          {[
+            { num: "1", label: "Your details" },
+            { num: "2", label: "College details" },
+            { num: "3", label: "Choose programme" },
+            { num: "4", label: "Review & pay" },
+          ].map((s) => (
+            <div
+              key={s.num}
+              className="flex items-center gap-2.5 rounded-2xl border border-border-main bg-bg-main px-3.5 py-3"
+            >
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-primary text-xs font-extrabold text-white">
+                {s.num}
+              </span>
+              <span className="text-xs sm:text-sm font-bold text-text-main leading-tight">
+                {s.label}
+              </span>
+            </div>
+          ))}
+        </div>
+
+        <div className="space-y-1">
+          <p className="text-base sm:text-lg font-bold text-text-main">
+            Training fees start from{" "}
+            <span className="text-emerald-500 font-extrabold">₹499</span>
+          </p>
+          <p className="text-xs text-text-muted">
+            You see the exact fee before you pay. Partner colleges may have their own rate.
+          </p>
+        </div>
+
+        <div className="space-y-3">
           <button
-            type="submit"
-            disabled={isSearching}
-            className="px-8 py-4 bg-brand-primary hover:bg-brand-primary/95 disabled:opacity-50 text-white font-bold rounded-2xl shadow-lg hover:shadow-brand-primary/25 transition text-base flex items-center justify-center gap-2 cursor-pointer"
+            type="button"
+            onClick={handleStartNewRegistration}
+            className="w-full sm:w-auto min-w-[200px] rounded-xl bg-brand-primary px-8 py-3.5 text-base font-extrabold text-white shadow-md hover:bg-brand-primary/90 transition-colors cursor-pointer"
           >
-            {isSearching ? (
-              <>
-                <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                Searching...
-              </>
-            ) : (
-              <>🔍 Verify Student</>
-            )}
+            Register
           </button>
-        </form>
+          <p className="text-xs text-text-muted">
+            Already registered?{" "}
+            <Link href="/login" className="font-bold text-brand-primary hover:underline">
+              Log in
+            </Link>
+          </p>
+        </div>
 
-        {searchError && (
-          <div className="p-5 bg-red-500/10 border-2 border-red-500/30 rounded-2xl text-center space-y-4 animate-fadeIn">
-            <p className="text-red-500 font-bold text-sm sm:text-base">
-              ⚠️ {searchError}
-            </p>
-            <div className="p-4 bg-bg-card/90 rounded-2xl border border-border-main space-y-3 shadow-inner">
-              <p className="text-xs sm:text-sm text-text-main font-semibold">
-                Is your Roll / Registration Number not pre-filled by us or is your college not listed as a partner college?
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 justify-center pt-1">
-                <button
-                  type="button"
-                  onClick={handleStartNewRegistration}
-                  className="px-6 py-3 bg-brand-primary hover:bg-brand-primary/90 text-white font-extrabold text-xs sm:text-sm rounded-xl shadow-md transition cursor-pointer flex items-center justify-center gap-2"
-                >
-                  📝 Register as New Student Here
-                </button>
-                <button
-                  type="button"
-                  onClick={() => router.push("/register")}
-                  className="px-6 py-3 bg-bg-main border-2 border-brand-primary/40 text-brand-primary hover:bg-brand-primary/10 font-extrabold text-xs sm:text-sm rounded-xl transition cursor-pointer flex items-center justify-center gap-2"
-                >
-                  🌐 Follow Normal Registration Page →
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
-      </div>
-
-      {/* Dedicated Section for New / Non-Partner College Students */}
-      {(!searchSuccess || (!partnerStudent && !isNewStudent)) && (
-        <div className="max-w-3xl mx-auto bg-gradient-to-br from-brand-primary/10 via-bg-card to-brand-secondary/10 border-2 border-brand-primary/30 rounded-3xl p-6 sm:p-8 shadow-xl space-y-5 animate-fadeIn">
-          <div className="flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-primary to-brand-secondary text-white flex items-center justify-center font-black text-2xl shadow-lg shrink-0">
-              ✨
-            </div>
-            <div>
-              <h3 className="text-lg sm:text-xl font-extrabold text-text-main">
-                New Student or Non-Partner College?
-              </h3>
-              <p className="text-xs sm:text-sm text-text-muted font-medium">
-                If your Roll No. or Registration No. is not pre-filled in our partner system, follow the normal registration process below.
-              </p>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            {/* Option 1: Go to Full Multi-Step Registration */}
-            <div
-              onClick={() => router.push("/register")}
-              className="p-5 bg-bg-card border-2 border-border-main hover:border-brand-primary rounded-2xl transition cursor-pointer group hover:shadow-xl flex flex-col justify-between"
+        <div className="rounded-2xl border border-border-main bg-bg-main p-4 text-left space-y-2.5">
+          <p className="text-xs font-bold text-text-main">
+            Need help with your registration?
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <a
+              href="https://whatsapp.com/channel/0029VbD99mRDJ6H8VJ0Jc417"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
             >
-              <div className="space-y-2">
-                <div className="flex items-center justify-between">
-                  <span className="text-2xl">🌐</span>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-brand-primary bg-brand-primary/10 px-2.5 py-1 rounded-full">
-                    Full Wizard
-                  </span>
-                </div>
-                <h4 className="font-bold text-base text-text-main group-hover:text-brand-primary transition">
-                  Follow Normal Registration Page
-                </h4>
-                <p className="text-xs text-text-muted leading-relaxed">
-                  Navigate to our full step-by-step registration wizard with course catalog & domain selection.
-                </p>
-              </div>
-              <button
-                type="button"
-                className="mt-4 w-full py-2.5 bg-brand-primary text-white font-bold text-xs rounded-xl shadow-md group-hover:bg-brand-primary/90 transition flex items-center justify-center gap-1.5 cursor-pointer"
-              >
-                Go to Registration Page
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </button>
-            </div>
-
-            {/* Option 2: Direct Registration on Portal */}
-            <div
-              onClick={handleStartNewRegistration}
-              className="p-5 bg-bg-card border-2 border-border-main hover:border-brand-secondary rounded-2xl transition cursor-pointer group hover:shadow-xl flex flex-col justify-between"
+              WhatsApp channel
+            </a>
+            <a
+              href="tel:+919204312848"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
             >
-              <div className="space-y-2">
-                <div className="flex items-center justify-between">
-                  <span className="text-2xl">📝</span>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-brand-secondary bg-brand-secondary/10 px-2.5 py-1 rounded-full">
-                    Instant Form
-                  </span>
-                </div>
-                <h4 className="font-bold text-base text-text-main group-hover:text-brand-secondary transition">
-                  Register as New Student
-                </h4>
-                <p className="text-xs text-text-muted leading-relaxed">
-                  Fill your personal & academic details, select your university & degree, choose an internship and enroll directly.
-                </p>
-              </div>
-              <button
-                type="button"
-                className="mt-4 w-full py-2.5 bg-bg-main border-2 border-brand-secondary/40 text-brand-secondary font-bold text-xs rounded-xl group-hover:bg-brand-secondary/10 transition flex items-center justify-center gap-1.5 cursor-pointer"
-              >
-                Start New Registration
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </button>
-            </div>
+              📞 +91 9204312848
+            </a>
+            <a
+              href="mailto:info@kpinterns.in"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-border-main bg-bg-card px-3 py-1.5 text-xs font-bold text-text-main hover:border-brand-primary/50"
+            >
+              ✉️ info@kpinterns.in
+            </a>
           </div>
         </div>
+
+        <p className="text-xs text-text-muted">
+          College staff:{" "}
+          <Link href="/admin/auth/college-admin" className="font-bold text-brand-primary hover:underline">
+            sign in to look up a student by roll number
+          </Link>
+        </p>
+      </div>
       )}
 
       {/* Step Stepper Form for Partner / New Students */}
@@ -1231,38 +1180,25 @@ export default function PartnerStudentPortalPage() {
               <div>
                 <h3 className="text-2xl font-bold text-text-main flex items-center gap-3">
                   {isNewStudent
-                    ? "New Student Registration 📝"
+                    ? "Register for your training 📝"
                     : `Welcome, ${studentForm.fullName || partnerStudent?.fullName || "Student"}! 👋`}
                 </h3>
                 <p className="text-text-muted text-sm mt-1">
                   {isNewStudent
-                    ? "Complete your step-by-step registration below to enroll directly."
-                    : "Please review and complete your step-by-step registration below."}{" "}
-                  <span className="text-red-500 font-bold">* Every field is required</span> for final internship registration.
+                    ? "Four short steps: your details, your college, your programme, then review and pay. Fields marked * are required."
+                    : "Please review and complete your step-by-step registration below."}
                 </p>
               </div>
-              <button
-                type="button"
-                onClick={() => {
-                  setSearchSuccess(false);
-                  setIsNewStudent(false);
-                  setPartnerStudent(null);
-                  setCurrentStep(1);
-                }}
-                className="px-3 py-1.5 bg-bg-main border border-border-main text-text-muted hover:text-brand-primary text-xs font-semibold rounded-xl transition cursor-pointer self-start sm:self-auto"
-              >
-                🔍 Search Roll No. Again
-              </button>
             </div>
 
             {/* Stepper Progress Bar */}
             <div className="pt-2">
               <div className="flex items-center justify-between max-w-2xl mx-auto">
                 {[
-                  { id: 1, label: "Personal Details", icon: "👤" },
-                  { id: 2, label: "Academic Info", icon: "🎓" },
-                  { id: 3, label: "Select Internship", icon: "💼" },
-                  { id: 4, label: "Review & Pay", icon: "💳" },
+                  { id: 1, label: "Your Details", icon: "1" },
+                  { id: 2, label: "College Details", icon: "2" },
+                  { id: 3, label: "Programme", icon: "3" },
+                  { id: 4, label: "Review & Pay", icon: "4" },
                 ].map((s, idx) => (
                   <div key={s.id} className="flex items-center flex-1 last:flex-none">
                     <div className="flex flex-col items-center">

@@ -33,6 +33,7 @@ async function connectDB() {
       minPoolSize: 5,
       socketTimeoutMS: 45000,
       connectTimeoutMS: 15000,
+      family: 4, // Force IPv4 to avoid Atlas TLS alert 80 on unwhitelisted IPv6 addresses
       retryWrites: true,
       w: "majority",
     };

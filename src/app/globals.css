@@ -4,8 +4,10 @@
   --color-brand-primary: #4f46e5;
   --color-brand-secondary: #06b6d4;
   --color-brand-success: #10b981;
+  --color-brand-ink: #4338ca;
 
   --color-bg-main: #f8fafc;
+  --color-bg-soft: #f0f2fb;
   --color-bg-card: #ffffff;
   --color-text-main: #0f172a;
   --color-text-muted: #475569;
@@ -16,6 +18,8 @@
 
 :root {
   color-scheme: light;
+  --kp-marker: #fcd34d;
+  --kp-mark-text: inherit;
 }
 
 /* 🌙 When the 'html' or 'body' tag has the 'dark' class, apply these variables */
@@ -24,11 +28,23 @@ html.dark,
 body.dark,
 .dark {
   --color-bg-main: #0f172a;
+  --color-bg-soft: #162033;
   --color-bg-card: #1e293b;
   --color-text-main: #f8fafc;
   --color-text-muted: #94a3b8;
   --color-border-main: #334155;
+  --color-brand-ink: #a5b4fc;
+  --kp-marker: transparent;
+  --kp-mark-text: #fcd34d;
   color-scheme: dark !important;
+}
+
+.kp-mark {
+  background-image: linear-gradient(transparent 58%, var(--kp-marker) 58%, var(--kp-marker) 92%, transparent 92%);
+  color: var(--kp-mark-text);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding: 0 0.1em;
 }
 
 html, body {

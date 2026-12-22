@@ -6,7 +6,7 @@ import LogoutConfirmModal from "./LogoutConfirmModal.jsx";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [isDarkMode, setIsDarkMode] = useState(true);
+  const [isDarkMode, setIsDarkMode] = useState(false);
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [user, setUser] = useState(null);
   const [isLogoutModalOpen, setIsLogoutModalOpen] = useState(false);
@@ -54,23 +54,22 @@ export default function Navbar() {
     }
   }, [isDarkMode]);
 
-  // Dynamic Array for your menu links to keep code clean and maintainable
   const navLinks = [
-    { label: "Home", href: "/" },
-    { label: "Explore Internships", href: "/internship" },
-    { label: "Courses", href: "/courses" },
+    { label: "Training", href: "/internship" },
+    { label: "Workshops & Courses", href: "/courses" },
+    { label: "Entrepreneurship", href: "/entrepreneurship" },
+    { label: "Webinars", href: "/webinars" },
+    { label: "University Corner", href: "/university" },
     { label: "Verify", href: "/verify" },
-    { label: "About us", href: "/about" },
-    { label: "Contact", href: "/contact" },
   ];
 
   return (
     <>
-      <nav className="bg-bg-card border-b border-border-main sticky top-0 z-50 transition-colors duration-200 shadow-sm">
-      <div className="px-4 sm:px-8 lg:px-[60px]">
+      <nav className="bg-bg-card/95 backdrop-blur border-b border-border-main sticky top-0 z-50 transition-colors duration-200">
+      <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-[60px]">
         <div className="flex items-center justify-between h-16">
           
-          {/* Brand Logo Section from your notes */}
+          {/* Brand Logo */}
           <div className="shrink-0 flex items-center">
             <Link href="/" className="text-xl font-extrabold tracking-tight text-text-main">
               <span className="text-bg-main bg-text-main rounded-full p-2">Kp</span><span className="text-brand-primary">Interns</span>
@@ -78,12 +77,12 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Navigation Links Menu */}
-          <div className="hidden lg:flex items-center space-x-15">
+          <div className="hidden lg:flex items-center gap-6 xl:gap-8 ml-8">
             {navLinks.map((link) => (
               <Link   
                 key={link.label}
                 href={link.href}
-                className="text-sm font-medium text-text-muted hover:text-brand-primary transition-colors"
+                className="whitespace-nowrap text-sm font-medium text-text-muted hover:text-text-main transition-colors"
               >
                 {link.label}
               </Link>

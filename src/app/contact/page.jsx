@@ -232,11 +232,10 @@ export default function ContactPage() {
         {/* Header Section */}
         <ScrollReveal className="text-center mb-16" direction="fade">
           <h1 className="text-4xl md:text-5xl font-extrabold text-text-main mb-4">
-            Get in Touch
+            Talk to us
           </h1>
           <p className="text-lg text-text-muted max-w-2xl mx-auto">
-            Reach out to us via any of these channels or visit our office in
-            Patna. We'd love to hear from you!
+            Call, email or message us, or drop in at our Saharsa office. We are happy to help.
           </p>
         </ScrollReveal>
 

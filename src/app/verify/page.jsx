@@ -202,9 +202,7 @@ export default function VerifyPage() {
             Certificate <span className="text-brand-primary">Verification</span>
           </h1>
           <p className="text-xl text-text-muted max-w-3xl mx-auto leading-relaxed">
-            Verify the authenticity of Kp Interns certificates instantly. Enter
-            your Certificate ID, email, or phone number to get complete
-            verification details.
+            Check whether a Kp Interns certificate is genuine. Type the Certificate ID, email or phone number to see the full record.
           </p>
         </div>
       </section>

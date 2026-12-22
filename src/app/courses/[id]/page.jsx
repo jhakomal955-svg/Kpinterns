@@ -169,29 +169,23 @@ export default function CourseDetailLearnPage() {
         }
 
         const token = localStorage.getItem("userToken");
-        if (!token) return;
-        fetch("/api/user", {
-          headers: { Authorization: `Bearer ${token}` }
-        })
-          .then(res => res.json())
-          .then(data => {
-            if (data.success && data.data) {
-              setUserData(data.data);
-              localStorage.setItem("userData", JSON.stringify(data.data));
-              const hasCourse = data.data.ActiveCources?.some(
-                (c) => (c.course?._id || c.course) === courseId
-              );
-              setIsEnrolled(!!hasCourse);
-
-              setTimeout(() => {
-                const storedCourse = data.data.ActiveCources?.find(
+        if (token) {
+          fetch("/api/user", {
+            headers: { Authorization: `Bearer ${token}` }
+          })
+            .then(res => res.json())
+            .then(data => {
+              if (data.success && data.data) {
+                setUserData(data.data);
+                localStorage.setItem("userData", JSON.stringify(data.data));
+                const hasCourse = data.data.ActiveCources?.some(
                   (c) => (c.course?._id || c.course) === courseId
                 );
-                setIsEnrolled(freshEnrolled);
-              }, 0);
-            }
-          })
-          .catch(err => console.error("Error syncing profile:", err));
+                setIsEnrolled(!!hasCourse);
+              }
+            })
+            .catch(err => console.error("Error syncing profile:", err));
+        }
       } catch (e) {
         console.error("Error parsing user data:", e);
       }

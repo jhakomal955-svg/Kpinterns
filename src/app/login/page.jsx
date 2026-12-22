@@ -133,27 +133,43 @@ export default function LoginPage() {
             <span className="text-brand-primary">Interns</span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-bold text-text-main mb-3 font-poppins">
-            Student sign-in
+            Student login
           </h1>
           <p className="text-lg text-text-muted font-poppins">
-            For enrolled students (intern dashboard)
+            Sign in to your student dashboard
           </p>
         </div>
 
         {/* Login Card */}
         <div className="bg-bg-card rounded-3xl shadow-2xl p-8 border border-border-main backdrop-blur-sm animate-fade-in">
+          {/* Mode Toggle (Password / One-time code) */}
+          <div className="grid grid-cols-2 rounded-xl border border-border-main bg-bg-main p-1 mb-6">
+            <button
+              type="button"
+              className="rounded-lg bg-gradient-to-r from-brand-primary to-brand-secondary py-2.5 text-sm font-bold text-white shadow-sm cursor-pointer"
+            >
+              Password
+            </button>
+            <Link
+              href="/forgot-password"
+              className="rounded-lg py-2.5 text-center text-sm font-bold text-text-muted hover:text-text-main transition-colors"
+            >
+              One-time code
+            </Link>
+          </div>
+
           <form onSubmit={handleSubmit} className="space-y-6">
             {/* Email or Phone Input */}
             <div>
-              <label className="block text-sm font-bold text-text-main uppercase tracking-wider mb-3 ml-1">
-                Email or Phone Number
+              <label className="block text-xs font-bold text-text-main uppercase tracking-wider mb-2.5 ml-1">
+                Email, mobile or registration no.
               </label>
               <input
                 type="text"
                 name="emailOrPhone"
                 value={formData.emailOrPhone}
                 onChange={handleInputChange}
-                placeholder="Email or 10-digit phone"
+                placeholder="Email, mobile or reg. no."
                 className={`w-full px-5 py-4 rounded-xl border-2 transition-all bg-bg-main font-poppins focus:outline-none focus:ring-2 focus:ring-brand-primary/20 ${
                   errors.emailOrPhone
                     ? "border-red-500"
@@ -177,7 +193,7 @@ export default function LoginPage() {
                   href="/forgot-password"
                   className="text-sm font-bold text-brand-primary hover:text-brand-secondary transition-colors"
                 >
-                  FORGOT?
+                  Forgot password?
                 </Link>
               </div>
               <div className="relative">
@@ -269,14 +285,32 @@ export default function LoginPage() {
 
             {/* Register Link */}
             <div className="text-center pt-4 border-t border-border-main">
-              <p className="text-text-muted font-poppins">
-                New user?{" "}
+              <p className="text-sm text-text-muted font-poppins">
+                First time here?{" "}
                 <Link
                   href="/register-process"
                   className="text-brand-primary font-bold hover:text-brand-secondary transition-colors"
                 >
-                  Register here
+                  Create your account
                 </Link>
+              </p>
+            </div>
+
+            {/* Older account notice */}
+            <div className="rounded-2xl border border-amber-300 bg-amber-50/80 dark:bg-amber-950/30 dark:border-amber-700/50 p-4 text-xs leading-relaxed text-amber-900 dark:text-amber-200">
+              <p className="font-bold mb-1">Can&apos;t log in to an older account?</p>
+              <p>
+                Some accounts from earlier programmes are missing their email or
+                phone number. If your login or password reset does not work, write
+                to{" "}
+                <a
+                  href="mailto:info@kpinterns.in"
+                  className="font-bold underline"
+                >
+                  info@kpinterns.in
+                </a>{" "}
+                with your full name and your certificate or registration number,
+                and we will restore your access.
               </p>
             </div>
           </form>

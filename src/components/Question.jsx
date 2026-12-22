@@ -1,118 +1,162 @@
 "use client";
+
 import React, { useState } from "react";
+import Link from "next/link";
 
 const Question = () => {
-  // State to track which FAQ item is open
-  const [openIndex, setOpenIndex] = useState(null);
+  const [openIndex, setOpenIndex] = useState(0);
 
-  // Dummy FAQ data
-  const faqData = [
+  const faqs = [
     {
-      question: "What is Kp Interns?",
-      answer:
-        "Kp Interns is India's leading learning and compliance platform designed specifically for undergraduate and diploma students. We provide AICTE-registered and UGC-compliant virtual internships and skill-training courses structured under the NEP-2020 Choice Based Credit System (CBCS) to help you gain professional competence and transfer academic credits.",
+      q: "What is Kp Interns?",
+      a: "Kp Interns is India's leading learning and compliance platform designed specifically for undergraduate and diploma students. We provide AICTE-registered and UGC-compliant virtual internships and skill-training courses structured under the NEP-2020 Choice Based Credit System (CBCS) to help you gain professional competence and transfer academic credits.",
     },
     {
-      question: "How do the internship programs work?",
-      answer:
-        "Our internships are structured 120-hour programs split into training and hands-on project execution. You will attend interactive live classes via Google Meet, access recordings and study notes in your student dashboard, submit assignments, and work on real-world capstone projects under the guidance of assigned domain mentors.",
+      q: "How do the training programmes work?",
+      a: "Once you register and enroll in a program, you receive your official Offer Letter and full access to your student dashboard. You complete structured modules, submit practical assignments, attend live mentorship sessions, and take the final assessment to earn your verifiable certificate.",
     },
     {
-      question: "Are these internships valid for university credit submission?",
-      answer:
-        "Yes, absolutely. Our curriculum matches the 4-credit academic requirements of CCFUP / CBCS guidelines. Once you complete the internship, you receive a digitally signed certificate containing an integrated grade card, which is recognized and validated by state university registrars and department heads across Bihar and other states.",
+      q: "Are the certificates valid for university credit transfer?",
+      a: "Yes. Our 120-hour training and internship programs are structured around AICTE and UGC NEP-2020 guidelines, and every certificate includes a unique verification ID and QR code that your college or employer can verify online.",
     },
     {
-      question: "What courses and streams are available on Kp Interns?",
-      answer:
-        "We support a wide range of streams. For Technical tracks (B.Tech/Diploma), we offer Full Stack Development, IoT, ECE, Civil, Electrical, and Mechanical projects. For Non-Technical tracks, we offer customized programs in Arts (BA), Science (BSc), Commerce (BCom), Education, and Law domains tailored to fit your academic curriculum.",
+      q: "Which branches and streams are supported?",
+      a: "We offer dedicated programs for both Technical (B.Tech & Diploma in CSE, Civil, Electrical, ECE, Mechanical, IT) and Non-Technical graduation streams (BA, BSc, BCom, BBA, Education, and Law).",
     },
     {
-      question: "Do you provide verifiable certificates?",
-      answer:
-        "Yes. Every completion certificate is embedded with a unique Certificate ID and a secure QR code. Employers and college administrators can instantly search and verify your record's authenticity on our public Verification Portal to ensure complete trust.",
-    },
-    {
-      question: "How can I get support if I get stuck during my training?",
-      answer:
-        "We provide dedicated WhatsApp support group access with your domain mentor, alongside scheduled live interactive Q&A sessions. You can ask queries, submit intermediate drafts for review, and receive customized technical guidance directly from industry experts.",
+      q: "How can colleges or employers verify my certificate?",
+      a: "Anyone can visit our Verify page and enter your Certificate ID or scan the QR code printed on your certificate or offer letter to view your verified record.",
     },
   ];
 
-  // Toggle function for opening/closing FAQ items
-  const toggleFAQ = (index) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
-
   return (
-    <div className="px-4 sm:px-8 lg:px-[60px] py-4 lg:pb-10 bg-bg-main">
-      <div className="flex flex-col lg:flex-row lg:gap-x-20">
-        <div className="flex flex-col p-3">
-          <p className="text-brand-primary text-2xl mb-4 lg:mb-20 font-bold uppercase tracking-widest">
+    <section className="bg-bg-main py-14 sm:py-20">
+      <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-[60px]">
+        <div className="text-center">
+          <p className="flex items-center gap-3 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-brand-ink mb-4 justify-center">
+            <span className="h-px w-8 bg-brand-ink/60" aria-hidden="true" />
             FAQs
           </p>
-          <p className="text-3xl md:text-5xl text-text-main font-black leading-tight">
-            Guided by Expertise,
-            <br />
-            Driven by Success
-          </p>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.14] text-text-main">
+            Guided by expertise,{" "}
+            <span className="kp-mark">driven by success.</span>
+          </h2>
         </div>
-        <div className="space-y-4  w-full lg:w-1/2">
-          {faqData.map((faq, index) => (
-            <div
-              key={index}
-              className="bg-bg-card border border-border-main rounded-xl overflow-hidden shadow-md hover:shadow-lg hover:border-brand-primary/40 hover:bg-brand-primary/5 transition-all duration-300 items-center justify-center"
-            >
-              {/* Question Button */}
-              <button
-                onClick={() => toggleFAQ(index)}
-                className="w-full flex items-center justify-between px-6 sm:px-8 py-4 text-left focus:outline-none group"
-              >
-                <span className="text-lg md:text-xl text-text-main font-semibold pr-4">
-                  {faq.question}
-                </span>
 
-                {/* Plus/Minus Icon */}
-                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-brand-primary to-brand-secondary rounded-full flex items-center justify-center text-white transition-all duration-300 group-hover:scale-110 group-hover:shadow-lg">
-                  <svg
-                    className={`w-6 h-6 transition-transform duration-300 ${
-                      openIndex === index ? "rotate-45" : "rotate-0"
-                    }`}
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 6v6m0 0v6m0-6h6m-6 0H6"
-                    />
-                  </svg>
-                </div>
-              </button>
-
-              {/* Answer Content */}
+        <div className="mt-10 sm:mt-14 mx-auto max-w-4xl space-y-3">
+          {faqs.map((faq, idx) => {
+            const isOpen = openIndex === idx;
+            const num = String(idx + 1).padStart(2, "0");
+            return (
               <div
-                className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                  openIndex === index
-                    ? "max-h-96 opacity-100"
-                    : "max-h-0 opacity-0"
+                key={faq.q}
+                className={`rounded-2xl border bg-bg-card transition-colors ${
+                  isOpen ? "border-brand-primary/40" : "border-border-main"
                 }`}
               >
-                <div className="px-6 sm:px-8 pb-6 pt-0">
-                  <div className="border-t border-border-main/50 pt-4">
-                    <p className="text-text-muted text-base md:text-lg leading-relaxed">
-                      {faq.answer}
-                    </p>
-                  </div>
+                <button
+                  type="button"
+                  aria-expanded={isOpen}
+                  onClick={() => setOpenIndex(isOpen ? -1 : idx)}
+                  className="w-full flex items-center gap-4 sm:gap-6 px-5 sm:px-7 py-5 text-left cursor-pointer"
+                >
+                  <span className="text-sm sm:text-base font-extrabold text-brand-ink">
+                    {num}
+                  </span>
+                  <span className="flex-1 text-base sm:text-lg font-bold text-text-main">
+                    {faq.q}
+                  </span>
+                  <span
+                    className={`flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full transition-colors ${
+                      isOpen
+                        ? "bg-brand-primary text-white"
+                        : "bg-brand-primary/10 text-brand-ink"
+                    }`}
+                  >
+                    <svg
+                      className={`w-4 h-4 transition-transform duration-300 ${
+                        isOpen ? "rotate-45" : ""
+                      }`}
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2.5}
+                      aria-hidden="true"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M12 4.5v15m7.5-7.5h-15"
+                      />
+                    </svg>
+                  </span>
+                </button>
+
+                <div
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+                  }`}
+                >
+                  <p className="px-5 sm:px-7 pb-6 sm:pl-[4.25rem] text-sm sm:text-base text-text-muted leading-relaxed">
+                    {faq.a}
+                  </p>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
+        </div>
+
+        {/* Bottom CTA Banner */}
+        <div className="relative overflow-hidden mt-12 sm:mt-16 rounded-[28px] bg-[#3730a3] px-6 py-10 sm:px-12 sm:py-14 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+          <div
+            className="pointer-events-none absolute -right-16 -top-24 h-72 w-72 rounded-full bg-white/10"
+            aria-hidden="true"
+          />
+          <div
+            className="pointer-events-none absolute right-40 -bottom-28 h-56 w-56 rounded-full bg-amber-300/20"
+            aria-hidden="true"
+          />
+          <div className="relative max-w-2xl">
+            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-white">
+              Ready to fulfill your internship credits and{" "}
+              <span className="text-amber-300">up-skill?</span>
+            </h3>
+            <p className="mt-3 text-sm sm:text-base text-indigo-100 leading-relaxed">
+              Join thousands of students who are already learning, growing, and
+              getting certified with us.
+            </p>
+          </div>
+          <div className="relative flex flex-col sm:flex-row gap-3 flex-shrink-0">
+            <Link
+              href="/internship"
+              className="group inline-flex items-center justify-center gap-2 rounded-xl bg-amber-400 px-7 py-4 text-sm sm:text-base font-extrabold text-indigo-950 shadow-lg shadow-black/20 hover:bg-amber-300 transition-colors"
+            >
+              Start Training Today
+              <svg
+                className="w-4 h-4 group-hover:translate-x-1 transition-transform"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2.5}
+                aria-hidden="true"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
+                />
+              </svg>
+            </Link>
+            <Link
+              href="/courses"
+              className="inline-flex items-center justify-center rounded-xl border-2 border-white/60 px-7 py-4 text-sm sm:text-base font-bold text-white hover:bg-white/10 transition-colors"
+            >
+              Start Course
+            </Link>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

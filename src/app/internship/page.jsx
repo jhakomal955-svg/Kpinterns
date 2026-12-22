@@ -363,10 +363,10 @@ export default function InternshipsPage() {
         {/* Header Section */}
         <div className="text-center mb-16 animate-fade-in">
           <h1 className="text-4xl sm:text-5xl font-black mb-4 tracking-tight">
-            Explore <span className="text-brand-primary">Internships</span>
+            Explore <span className="text-brand-primary">Training</span>
           </h1>
           <p className="text-lg text-text-muted max-w-2xl mx-auto">
-            Apply to domain-focused, industry-aligned internships. Gain certificates, experience, and professional mentorship.
+            Join domain-focused, industry-aligned training programmes. Learn with mentors, complete an internship project, and earn your certificate.
           </p>
         </div>
 

@@ -10,19 +10,24 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
-const SITE_URL = "https://www.kpinterns.com";
+const SITE_URL = "https://www.Kpinterns.com";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Kpinterns - Internship and courses provider",
-    template: "%s | KpInterns",
+    template: "%s | Kpinterns.com",
   },
   description:
     "Kp Interns is India's leading learning and credit compliance partner – helping UG and diploma students complete AICTE & UGC compliant internships and courses under NEP-2020 with verifiable certificates.",
   keywords: [
-    "KpInterns",
-    "KP Interns",
+    "Kpinterns",
+    "Kpinterns",
+    "Kpinterns.com",
+    "Kpinterns.in",
+    "Kpinterns",
+    "Kpinterns.com",
+    "Kpinterns.in",
     "AICTE internship",
     "UGC NEP 2020 internship",
     "B.Tech internship Bihar",
@@ -37,7 +42,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    siteName: "KpInterns",
+    siteName: "Kpinterns.com",
     title: "Kpinterns - Internship and courses provider",
     description:
       "AICTE & UGC compliant 120-hour training, internships, and skill courses for UG and diploma students with verifiable QR certificates.",
@@ -46,7 +51,7 @@ export const metadata = {
         url: "/banner.png",
         width: 1200,
         height: 630,
-        alt: "KpInterns - Internship and courses platform for UG students",
+        alt: "Kpinterns - Internship and courses platform for UG students",
       },
     ],
   },
@@ -76,13 +81,13 @@ const jsonLd = {
     {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      name: "KpInterns",
+      name: "Kpinterns",
       url: SITE_URL,
       logo: `${SITE_URL}/icon.png`,
       sameAs: [
-        "https://www.linkedin.com/company/kpinterns.com/",
-        "https://youtube.com/@kpinterns",
-        "https://www.instagram.com/kpinterns020",
+        "https://www.linkedin.com/company/Kpinterns.com/",
+        "https://youtube.com/@Kpinterns",
+        "https://www.instagram.com/Kpinterns020",
       ],
       contactPoint: {
         "@type": "ContactPoint",
@@ -95,7 +100,7 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: "KpInterns",
+      name: "Kpinterns",
       publisher: { "@id": `${SITE_URL}/#organization` },
       potentialAction: {
         "@type": "SearchAction",

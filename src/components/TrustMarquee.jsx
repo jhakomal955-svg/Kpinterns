@@ -13,7 +13,7 @@ const TrustMarquee = () => {
     {
       name: "AICTE Registered",
       detail: "Technical Course Regulated",
-      image: "/Aicte.png",
+      image: "/aicte.png",
     },
     {
       name: "ISO 9001:2015",

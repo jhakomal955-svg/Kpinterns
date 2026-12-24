@@ -19,7 +19,7 @@ const Hero = () => {
 
   const approvals = [
     { label: "UGC Compliant", image: "/ugc.jpg" },
-    { label: "AICTE Registered", image: "/Aicte.png" },
+    { label: "AICTE Registered", image: "/aicte.png" },
     { label: "ISO 9001:2015", image: "/iso.png" },
     { label: "MSME Registered", image: "/msme.png" },
     { label: "MCA Registered", image: "/mca.png" },
@@ -44,7 +44,7 @@ const Hero = () => {
           aria-hidden="true"
         />
 
-        <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-[60px] relative grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-8 lg:gap-12 items-end pt-10 sm:pt-14 lg:pt-16">
+        <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-[60px] relative grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-8 lg:gap-12 items-end pt-4 sm:pt-6 lg:pt-8">
           {/* Left Column */}
           <div className="lg:pb-36 lg:self-center">
             <p className="inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-white">

@@ -74,24 +74,34 @@ const StudentTools = () => {
               </button>
             </div>
 
-            <div className="relative overflow-x-auto scrollbar-hide px-5 sm:px-8">
-              <div className="flex gap-3 w-max">
-                {tools.map((tool) => (
-                  <a
-                    key={tool.name}
-                    href={tool.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-shrink-0 w-[230px] rounded-2xl border border-border-main bg-bg-card p-4 hover:border-amber-400 transition-colors"
+            <div className="relative overflow-hidden animate-marquee-paused">
+              <div className="flex">
+                {[0, 1].map((dup) => (
+                  <div
+                    key={dup}
+                    aria-hidden={dup === 1}
+                    className="flex gap-3 pr-3 shrink-0 animate-marquee"
+                    style={paused ? { animationPlayState: "paused" } : undefined}
                   >
-                    <span className="inline-block rounded-md bg-brand-primary/10 px-2 py-0.5 text-[11px] font-bold text-brand-ink">
-                      {tool.tag}
-                    </span>
-                    <p className="mt-2 text-sm font-bold text-text-main">
-                      {tool.name}
-                    </p>
-                    <p className="mt-0.5 text-xs text-text-muted">{tool.desc}</p>
-                  </a>
+                    {tools.map((tool) => (
+                      <a
+                        key={`${dup}-${tool.name}`}
+                        href={tool.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        tabIndex={dup === 1 ? -1 : undefined}
+                        className="flex-shrink-0 w-[230px] rounded-2xl border border-border-main bg-bg-card p-4 hover:border-amber-400 transition-colors"
+                      >
+                        <span className="inline-block rounded-md bg-brand-primary/10 px-2 py-0.5 text-[11px] font-bold text-brand-ink">
+                          {tool.tag}
+                        </span>
+                        <p className="mt-2 text-sm font-bold text-text-main">
+                          {tool.name}
+                        </p>
+                        <p className="mt-0.5 text-xs text-text-muted">{tool.desc}</p>
+                      </a>
+                    ))}
+                  </div>
                 ))}
               </div>
             </div>

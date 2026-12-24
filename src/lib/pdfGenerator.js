@@ -418,10 +418,10 @@ export async function generateOfferLetter(student, internship, verificationId) {
       doc.moveTo(40, accreditationDividerY).lineTo(555.28, accreditationDividerY).lineWidth(0.5).strokeColor(borderColor).stroke();
 
       const badges = [
-        { fileName: "Aicte.png", fallbackName: "Aicte.png", width: 44, height: 44 },
+        { fileName: "aicte.png", fallbackName: "aicte.png", width: 44, height: 44 },
         { fileName: "mca.png", fallbackName: "mca.png", width: 85, height: 34 },
-        { fileName: "Iso.png", fallbackName: "Iso.png", width: 44, height: 44 },
-        { fileName: "Msme.png", fallbackName: "Msme.png", width: 44, height: 44 },
+        { fileName: "iso.png", fallbackName: "iso.png", width: 44, height: 44 },
+        { fileName: "msme.png", fallbackName: "msme.png", width: 44, height: 44 },
         { fileName: "nip.png", fallbackName: "nip.png", width: 70, height: 38 }
       ];
 
@@ -903,7 +903,7 @@ export async function generateNonTechnicalCertificate(student, program, type, ve
 
       // Badges directly below line at the bottom
       const badges = [
-        { file: "Aicte.png", width: 44, height: 44 },
+        { file: "aicte.png", width: 44, height: 44 },
         { file: "mca.png", width: 85, height: 34 },
         { file: "iso.png", width: 44, height: 44 },
         { file: "msme.png", width: 44, height: 44 },
@@ -1164,10 +1164,10 @@ export async function generateCertificate(student, program, type, verificationId
       doc.moveTo(60, bottomBadgeY - 12).lineTo(781.89, bottomBadgeY - 12).lineWidth(0.5).strokeColor(borderColor).stroke();
 
       const badges = [
-        { fileName: "Aicte.png", fallbackName: "Aicte.png", width: 44, height: 44 },
+        { fileName: "aicte.png", fallbackName: "aicte.png", width: 44, height: 44 },
         { fileName: "mca.png", fallbackName: "mca.png", width: 85, height: 34 },
-        { fileName: "Iso.png", fallbackName: "Iso.png", width: 44, height: 44 },
-        { fileName: "Msme.png", fallbackName: "Msme.png", width: 44, height: 44 },
+        { fileName: "iso.png", fallbackName: "iso.png", width: 44, height: 44 },
+        { fileName: "msme.png", fallbackName: "msme.png", width: 44, height: 44 },
         { fileName: "nip.png", fallbackName: "nip.png", width: 70, height: 38 }
       ];
 
@@ -1408,10 +1408,10 @@ export async function generatePaymentReceipt(student, details) {
       // ── 9. Accreditation badges ───────────────────────────────────────────────
       const badgesY = footerY + 48;
       const badges = [
-        { fileName: "Aicte.png", fallbackName: "Aicte.png", width: 44, height: 44 },
+        { fileName: "aicte.png", fallbackName: "aicte.png", width: 44, height: 44 },
         { fileName: "mca.png", fallbackName: "mca.png", width: 85, height: 34 },
-        { fileName: "Iso.png", fallbackName: "Iso.png", width: 44, height: 44 },
-        { fileName: "Msme.png", fallbackName: "Msme.png", width: 44, height: 44 },
+        { fileName: "iso.png", fallbackName: "iso.png", width: 44, height: 44 },
+        { fileName: "msme.png", fallbackName: "msme.png", width: 44, height: 44 },
         { fileName: "nip.png", fallbackName: "nip.png", width: 70, height: 38 }
       ];
 
@@ -1744,10 +1744,10 @@ export async function generateAttendanceCertificate(student, internship, verific
 
         // 3. Accreditation Badges row (Aicte, Mca, Iso, Msme, Nip) centered
         const badges = [
-          { fileName: "Aicte.png", fallbackName: "Aicte.png", width: 44, height: 44 },
+          { fileName: "aicte.png", fallbackName: "aicte.png", width: 44, height: 44 },
           { fileName: "mca.png", fallbackName: "mca.png", width: 85, height: 34 },
-          { fileName: "Iso.png", fallbackName: "Iso.png", width: 44, height: 44 },
-          { fileName: "Msme.png", fallbackName: "Msme.png", width: 44, height: 44 },
+          { fileName: "iso.png", fallbackName: "iso.png", width: 44, height: 44 },
+          { fileName: "msme.png", fallbackName: "msme.png", width: 44, height: 44 },
           { fileName: "nip.png", fallbackName: "nip.png", width: 70, height: 38 }
         ];
 
@@ -2074,10 +2074,10 @@ export async function generateFilteredUsersPDF(users = [], activeFilters = {}) {
         doc.moveTo(35, accreditationDividerY).lineTo(560.28, accreditationDividerY).lineWidth(0.5).strokeColor(borderColor).stroke();
 
         const badges = [
-          { fileName: "Aicte.png", fallbackName: "Aicte.png", width: 38, height: 38 },
+          { fileName: "aicte.png", fallbackName: "aicte.png", width: 38, height: 38 },
           { fileName: "mca.png", fallbackName: "mca.png", width: 75, height: 30 },
-          { fileName: "Iso.png", fallbackName: "Iso.png", width: 38, height: 38 },
-          { fileName: "Msme.png", fallbackName: "Msme.png", width: 38, height: 38 },
+          { fileName: "iso.png", fallbackName: "iso.png", width: 38, height: 38 },
+          { fileName: "msme.png", fallbackName: "msme.png", width: 38, height: 38 },
           { fileName: "nip.png", fallbackName: "nip.png", width: 60, height: 32 }
         ];
 

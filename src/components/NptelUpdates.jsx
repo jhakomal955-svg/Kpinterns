@@ -76,31 +76,42 @@ const NptelUpdates = () => {
             </Link>
           </div>
 
-          <div className="space-y-3 pb-5 sm:pb-7 px-5 sm:px-8">
-            <p className="inline-flex items-center gap-2 text-sm font-bold text-text-main">
+          <div className="space-y-3 pb-5 sm:pb-7">
+            <p className="inline-flex items-center gap-2 text-sm font-bold text-text-main px-5 sm:px-8">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
               Registration open now
             </p>
-            <div className="flex gap-3 overflow-x-auto scrollbar-hide pb-1">
-              {courses.map((c) => (
-                <a
-                  key={c.title}
-                  href={c.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-shrink-0 w-[260px] rounded-2xl border border-border-main bg-bg-card p-4 hover:border-brand-primary/50 transition-colors"
-                >
-                  <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-brand-ink">
-                    <span>{c.institute}</span>
-                    <span className="rounded-full bg-emerald-500/10 text-emerald-600 px-2 py-0.5">
-                      {c.duration}
-                    </span>
+            <div className="relative overflow-hidden animate-marquee-paused pb-1">
+              <div className="flex">
+                {[0, 1].map((dup) => (
+                  <div
+                    key={dup}
+                    aria-hidden={dup === 1}
+                    className="flex gap-3 pr-3 shrink-0 animate-marquee"
+                  >
+                    {courses.map((c) => (
+                      <a
+                        key={`${dup}-${c.title}`}
+                        href={c.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        tabIndex={dup === 1 ? -1 : undefined}
+                        className="flex-shrink-0 w-[260px] rounded-2xl border border-border-main bg-bg-card p-4 hover:border-brand-primary/50 transition-colors"
+                      >
+                        <div className="flex items-center justify-between gap-2 text-[11px] font-bold text-brand-ink">
+                          <span>{c.institute}</span>
+                          <span className="rounded-full bg-emerald-500/10 text-emerald-600 px-2 py-0.5">
+                            {c.duration}
+                          </span>
+                        </div>
+                        <p className="mt-2 text-sm font-bold text-text-main line-clamp-1">
+                          {c.title}
+                        </p>
+                      </a>
+                    ))}
                   </div>
-                  <p className="mt-2 text-sm font-bold text-text-main line-clamp-1">
-                    {c.title}
-                  </p>
-                </a>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </div>

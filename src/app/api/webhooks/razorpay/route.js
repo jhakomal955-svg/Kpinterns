@@ -133,8 +133,8 @@ export async function POST(request) {
             user.ActiveInternship = user.ActiveInternship || [];
             user.ActiveInternship.push({
               internship: itemId,
-              internshipStatus: "Active",
-              progress: 0,
+              internshipStatus: "Completed",
+              progress: 100,
               paymentStatus: true,
               paymentDate: new Date(),
               paymentId,

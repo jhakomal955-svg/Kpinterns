@@ -667,8 +667,8 @@ export async function POST(request) {
         data.ActiveInternship = [
           {
             internship: matchedInternship._id,
-            internshipStatus: "Active",
-            progress: 0,
+            internshipStatus: "Completed",
+            progress: 100,
             paymentStatus: true,
             paymentDate: startDate,
             paymentId: paymentDetails?.razorpay_payment_id || null,

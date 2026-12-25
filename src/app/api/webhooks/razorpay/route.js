@@ -148,6 +148,8 @@ export async function POST(request) {
             });
             await user.save();
           } else if (!existingEnrollment.amount || existingEnrollment.amount === 0) {
+            existingEnrollment.internshipStatus = "Completed";
+            existingEnrollment.progress = 100;
             existingEnrollment.amount = price;
             existingEnrollment.paymentStatus = true;
             existingEnrollment.paymentDate = new Date();

@@ -38,7 +38,7 @@ export async function syncUserProgressAndStatus(user) {
             calculatedProgress = Math.min(100, Math.max(0, Math.round((completed / total) * 100)));
           }
 
-          if (item.progress !== calculatedProgress) {
+          if (item.internshipStatus !== "Completed" && item.progress !== calculatedProgress) {
             item.progress = calculatedProgress;
             hasChanges = true;
           }
@@ -105,7 +105,7 @@ export async function syncUserProgressAndStatus(user) {
             calculatedProgress = Math.min(100, Math.max(0, Math.round((completed / total) * 100)));
           }
 
-          if (item.progress !== calculatedProgress) {
+          if (item.courseStatus !== "Completed" && item.progress !== calculatedProgress) {
             item.progress = calculatedProgress;
             hasChanges = true;
           }

@@ -303,6 +303,8 @@ export async function POST(request) {
         });
       } else {
         // If student is already enrolled (e.g. 0-fee enrollment) and now paying the completion fee
+        existingEnrollment.internshipStatus = "Completed";
+        existingEnrollment.progress = 100;
         existingEnrollment.amount = finalAmount;
         existingEnrollment.paymentStatus = true;
         existingEnrollment.paymentDate = new Date();

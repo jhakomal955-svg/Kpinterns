@@ -182,6 +182,7 @@ export async function proxy(request) {
     (pathname === '/api/testimonial' && request.method === 'GET') ||
     (pathname === '/api/course' && request.method === 'GET') ||
     (pathname === '/api/internship' && request.method === 'GET') ||
+    (pathname === '/api/internship-cover' && request.method === 'GET') ||
     pathname === '/api/migrate-storage';
 
   const authHeader = request.headers.get('authorization');

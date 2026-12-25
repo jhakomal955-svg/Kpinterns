@@ -21,9 +21,10 @@ export default function NptelUpdatesPage() {
           NPTEL Course <span className="kp-mark">Registration Updates</span>
         </h1>
         <p className="mt-4 max-w-2xl text-base text-text-muted leading-relaxed">
-          Popular NPTEL courses and their registration dates, checked by our
-          team. Registration and exams are run by NPTEL; the button on each
-          course takes you to NPTEL.
+          Track trending NPTEL certification courses and enrolment windows
+          curated for students. All course registrations and examinations are
+          conducted directly by NPTEL—use the link on any card to visit the
+          official portal.
         </p>
 
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -59,8 +60,10 @@ export default function NptelUpdatesPage() {
         </div>
 
         <p className="mt-8 text-xs text-text-muted">
-          Dates come from NPTEL and are checked daily; NPTEL&apos;s own website
-          is always the final word. KpInterns is not part of NPTEL.
+          Schedule details are sourced from public NPTEL announcements and
+          reviewed regularly; always confirm final dates on the official NPTEL
+          website. KpInterns operates independently and is not affiliated with
+          NPTEL.
         </p>
       </div>
     </main>

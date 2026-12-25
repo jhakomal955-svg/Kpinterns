@@ -1,7 +1,7 @@
 export const metadata = {
   title: "University Corner - AKU & BEU Syllabus, Results & CGPA Calculator",
   description:
-    "Access AKU and BEU official results, syllabus, exam schedules, and a free SGPA / CGPA calculator in one place.",
+    "Quickly reach official AKU and BEU portals for exam timetables, results, and syllabi, plus calculate your semester SGPA and percentage.",
   alternates: { canonical: "/university" },
 };
 

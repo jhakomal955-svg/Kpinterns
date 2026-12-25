@@ -11,6 +11,7 @@ import connectDB from "@/lib/mongodb";
 import { createModel } from "@/lib/utils/schemaBuilder";
 import { CourseModel, AdminModel, UserModel } from "@/models";
 import { verifyAuth, getAuthUser } from "@/lib/jwt";
+import { resolveCourseThumbnail } from "@/lib/internshipCover";
 
 // Global memory cache for courses list to avoid database queries on every page navigation
 let coursesCache = global.coursesCache;
@@ -67,6 +68,7 @@ export async function GET(request) {
       }
 
       const courseObj = course.toObject();
+      courseObj.thumbnail = resolveCourseThumbnail(courseObj);
 
       // Strip sensitive data if they don't have full access
       if (!hasFullAccess && courseObj.content) {
@@ -91,6 +93,7 @@ export async function GET(request) {
       
       const sanitizedCourses = courses.map(c => {
         const obj = c.toObject();
+        obj.thumbnail = resolveCourseThumbnail(obj);
         if (!isAdminOrInstructor && obj.content) {
           obj.content = obj.content.map(mod => ({ _id: mod._id, title: mod.title }));
         }
@@ -119,6 +122,7 @@ export async function GET(request) {
     
     const sanitizedCourses = courses.map(c => {
       const obj = c.toObject();
+      obj.thumbnail = resolveCourseThumbnail(obj);
       if (!isAdminOrInstructor && obj.content) {
         obj.content = obj.content.map(mod => ({ _id: mod._id, title: mod.title }));
       }

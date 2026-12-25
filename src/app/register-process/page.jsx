@@ -1074,7 +1074,7 @@ export default function PartnerStudentPortalPage() {
         </p>
       </div>
 
-      {/* Overview Card matching kpinterns.in/register-process */}
+      {/* Overview Card */}
       {!searchSuccess && !partnerStudent && !isNewStudent && (
         <div className="max-w-3xl mx-auto bg-bg-card border border-border-main rounded-3xl p-6 sm:p-10 shadow-xl space-y-6 text-center">
           <h2 className="text-lg sm:text-xl font-bold text-text-main">

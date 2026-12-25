@@ -34,8 +34,9 @@ export default function UniversityCornerPage() {
           AKU and BEU, <span className="kp-mark">in one place</span>
         </h1>
         <p className="mt-4 max-w-2xl text-base text-text-muted leading-relaxed">
-          Latest notices, results, syllabus and exam schedules from the official
-          university websites, and a free SGPA / CGPA calculator.
+          Direct links to official university notifications, examination
+          calendars, syllabi, and result portals—paired with an instant SGPA and
+          percentage estimator.
         </p>
 
         {/* University Cards */}
@@ -48,8 +49,8 @@ export default function UniversityCornerPage() {
               Aryabhatta Knowledge University
             </h2>
             <p className="mt-2 text-sm text-text-muted">
-              State university for many professional and degree colleges across
-              Bihar.
+              A state-level affiliating university in Bihar overseeing
+              undergraduate, postgraduate, and professional degree institutions.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -79,8 +80,9 @@ export default function UniversityCornerPage() {
               Bihar Engineering University
             </h2>
             <p className="mt-2 text-sm text-text-muted">
-              State university for government and private engineering colleges in
-              Bihar (B.Tech, M.Tech, Ph.D).
+              Bihar&apos;s dedicated technical university governing public and
+              private engineering institutions offering B.Tech, M.Tech, and
+              doctoral programmes.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a

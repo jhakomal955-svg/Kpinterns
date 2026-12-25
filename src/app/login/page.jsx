@@ -296,19 +296,19 @@ export default function LoginPage() {
 
             {/* Older account notice */}
             <div className="rounded-2xl border border-amber-300 bg-amber-50/80 dark:bg-amber-950/30 dark:border-amber-700/50 p-4 text-xs leading-relaxed text-amber-900 dark:text-amber-200">
-              <p className="font-bold mb-1">Can&apos;t log in to an older account?</p>
+              <p className="font-bold mb-1">Need help accessing a legacy account?</p>
               <p>
-                Some accounts from earlier programmes are missing their email or
-                phone number. If your login or password reset does not work, write
-                to{" "}
+                Older learner profiles created during previous cohorts may not
+                have an updated email address or mobile number linked. If you are
+                unable to sign in or reset your password, please email{" "}
                 <a
                   href="mailto:info@Kpinterns.com"
                   className="font-bold underline"
                 >
                   info@Kpinterns.com
                 </a>{" "}
-                with your full name and your certificate or registration number,
-                and we will restore your access.
+                with your full name along with your registration or certificate
+                ID so our support team can help recover your account.
               </p>
             </div>
           </form>

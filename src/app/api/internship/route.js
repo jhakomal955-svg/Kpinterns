@@ -12,6 +12,7 @@ import { createModel } from "@/lib/utils/schemaBuilder";
 import { InternshipModel, AdminModel, UserModel } from "@/models";
 import { verifyAuth, getAuthUser } from "@/lib/jwt";
 import { normalizeDegree } from "@/lib/data/degreeDepartments";
+import { resolveInternshipThumbnail } from "@/lib/internshipCover";
 
 // Global memory cache for internships list to avoid database queries on every page navigation
 let internshipsCache = global.internshipsCache;
@@ -33,6 +34,8 @@ function sanitizeInternship(internship, isAdminOrInstructor, hasCompletedInterns
       ? obj.degree.map(normalizeDegree)
       : [normalizeDegree(obj.degree)];
   }
+
+  obj.thumbnail = resolveInternshipThumbnail(obj);
 
   if (!isAdminOrInstructor) {
     if (!hasCompletedInternship) {

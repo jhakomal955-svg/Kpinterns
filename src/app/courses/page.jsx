@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
+import { resolveCourseThumbnail } from "@/lib/internshipCover";
 
 export default function CoursesPage() {
   const [courses, setCourses] = useState([]);
@@ -198,7 +199,7 @@ export default function CoursesPage() {
                   </select>
                 </div>
               </div>
-              
+
               {/* Active Filter Badges */}
               {(searchTerm || selectedDept || selectedDifficulty || selectedPricing !== "all") && (
                 <div className="flex flex-wrap gap-2 pt-2 border-t border-border-main/50 animate-fade-in">
@@ -267,85 +268,76 @@ export default function CoursesPage() {
                       <div
                         className="group bg-bg-card border-2 border-border-main rounded-2xl overflow-hidden hover:border-brand-primary hover:shadow-xl transition-all duration-300 flex flex-col flex-1"
                       >
-                      {/* Visual Thumbnail representation */}
-                      <div className="relative h-48 bg-gradient-to-br from-brand-primary/20 via-brand-secondary/20 to-brand-primary/10 flex items-center justify-center overflow-hidden border-b border-border-main">
-                        {course.thumbnail ? (
-                          <img 
-                            src={course.thumbnail} 
-                            alt={course.title} 
+                        {/* Visual Thumbnail representation */}
+                        <div className="relative h-48 bg-gradient-to-br from-brand-primary/20 via-brand-secondary/20 to-brand-primary/10 flex items-center justify-center overflow-hidden border-b border-border-main">
+                          <img
+                            src={resolveCourseThumbnail(course)}
+                            alt={course.title}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-350"
                             loading="lazy"
                           />
-                        ) : (
-                          <>
-                            <div className="absolute inset-0 bg-brand-primary/10 group-hover:scale-105 transition-transform duration-350"></div>
-                            <span className="text-5xl group-hover:rotate-6 transition-transform duration-350 select-none">🎓</span>
-                          </>
-                        )}
-                        
-                        {/* Absolute Badges */}
-                        <div className="absolute top-4 left-4 flex flex-wrap gap-2 z-10">
-                          <span className="bg-bg-card/90 text-text-main text-[11px] uppercase tracking-wider font-extrabold px-2.5 py-1 rounded-full shadow border border-border-main">
-                            {course.department}
-                          </span>
-                          <span className={`text-white text-[11px] uppercase tracking-wider font-extrabold px-2.5 py-1 rounded-full shadow ${
-                            course.difficultyLevel === "Beginner" ? "bg-brand-success" :
-                            course.difficultyLevel === "Intermediate" ? "bg-brand-primary" : "bg-orange-500"
-                          }`}>
-                            {course.difficultyLevel}
-                          </span>
-                        </div>
-                      </div>
 
-                      {/* Card Body */}
-                      <div className="p-6 flex flex-col flex-1">
-                        
-                        <h3 className="text-xl font-bold text-text-main group-hover:text-brand-primary transition-colors line-clamp-1 mb-2">
-                          {course.title}
-                        </h3>
-                        
-                        <p className="text-text-muted text-sm line-clamp-3 mb-6 flex-1">
-                          {course.shortDescription || course.description}
-                        </p>
-
-                        {/* Pricing and Access Details */}
-                        <div className="flex items-center justify-between pt-4 border-t border-border-main mt-auto">
-                          <div className="flex flex-col">
-                            <span className="text-xs text-text-muted uppercase font-bold tracking-wider">Price</span>
-                            <span className="text-lg font-black text-text-main">
-                              {course.isFree ? "Free" : `₹${course.price}`}
+                          {/* Absolute Badges */}
+                          <div className="absolute top-4 left-4 flex flex-wrap gap-2 z-10">
+                            <span className="bg-bg-card/90 text-text-main text-[11px] uppercase tracking-wider font-extrabold px-2.5 py-1 rounded-full shadow border border-border-main">
+                              {course.department}
                             </span>
-                          </div>
-
-                          <div className="flex flex-col text-right">
-                            <span className="text-xs text-text-muted uppercase font-bold tracking-wider">Duration</span>
-                            <span className="text-sm font-semibold text-text-main capitalize">
-                              {course.duration ? course.duration.replace("-", " ") : "1 month"}
+                            <span className={`text-white text-[11px] uppercase tracking-wider font-extrabold px-2.5 py-1 rounded-full shadow ${course.difficultyLevel === "Beginner" ? "bg-brand-success" :
+                                course.difficultyLevel === "Intermediate" ? "bg-brand-primary" : "bg-orange-500"
+                              }`}>
+                              {course.difficultyLevel}
                             </span>
                           </div>
                         </div>
 
-                        {(() => {
-                          const isEnrolled = userData?.ActiveCources?.some(
-                            (c) => (c.course?._id || c.course) === course._id
-                          );
-                          return (
-                            <Link
-                              href={`/courses/${course._id}`}
-                              className={`w-full mt-6 font-bold py-3 px-4 rounded-xl text-center shadow transition-all block ${
-                                isEnrolled
-                                  ? "bg-brand-success hover:bg-brand-success/95 text-white"
-                                  : "bg-brand-primary hover:bg-brand-primary/95 text-white"
-                              }`}
-                            >
-                              {isEnrolled ? "Start Learning" : "View Details"}
-                            </Link>
-                          );
-                        })()}
+                        {/* Card Body */}
+                        <div className="p-6 flex flex-col flex-1">
+
+                          <h3 className="text-xl font-bold text-text-main group-hover:text-brand-primary transition-colors line-clamp-1 mb-2">
+                            {course.title}
+                          </h3>
+
+                          <p className="text-text-muted text-sm line-clamp-3 mb-6 flex-1">
+                            {course.shortDescription || course.description}
+                          </p>
+
+                          {/* Pricing and Access Details */}
+                          <div className="flex items-center justify-between pt-4 border-t border-border-main mt-auto">
+                            <div className="flex flex-col">
+                              <span className="text-xs text-text-muted uppercase font-bold tracking-wider">Price</span>
+                              <span className="text-lg font-black text-text-main">
+                                {course.isFree ? "Free" : `₹${course.price}`}
+                              </span>
+                            </div>
+
+                            <div className="flex flex-col text-right">
+                              <span className="text-xs text-text-muted uppercase font-bold tracking-wider">Duration</span>
+                              <span className="text-sm font-semibold text-text-main capitalize">
+                                {course.duration ? course.duration.replace("-", " ") : "1 month"}
+                              </span>
+                            </div>
+                          </div>
+
+                          {(() => {
+                            const isEnrolled = userData?.ActiveCources?.some(
+                              (c) => (c.course?._id || c.course) === course._id
+                            );
+                            return (
+                              <Link
+                                href={`/courses/${course._id}`}
+                                className={`w-full mt-6 font-bold py-3 px-4 rounded-xl text-center shadow transition-all block ${isEnrolled
+                                    ? "bg-brand-success hover:bg-brand-success/95 text-white"
+                                    : "bg-brand-primary hover:bg-brand-primary/95 text-white"
+                                  }`}
+                              >
+                                {isEnrolled ? "Start Learning" : "View Details"}
+                              </Link>
+                            );
+                          })()}
+                        </div>
                       </div>
-                    </div>
-                  </ScrollReveal>
-                ))}
+                    </ScrollReveal>
+                  ))}
                 </div>
               </>
             )}
@@ -354,4 +346,4 @@ export default function CoursesPage() {
       </div>
     </div>
   );
-}
+}

@@ -5,18 +5,18 @@ export default function WebinarsPage() {
   const steps = [
     {
       num: "01",
-      title: "Registration",
-      desc: "Register for webinars on this page once programmes are added.",
+      title: "Sign Up",
+      desc: "Pick an upcoming session from the schedule and book your spot once registration opens.",
     },
     {
       num: "02",
-      title: "Take part",
-      desc: "Join the sessions and complete the work set for you.",
+      title: "Participate",
+      desc: "Attend the live interactive talk and submit any assigned workshop tasks.",
     },
     {
       num: "03",
-      title: "Certificate",
-      desc: "Get a certificate with its own ID and QR code, easy for anyone to check.",
+      title: "Earn Credentials",
+      desc: "Receive a verifiable completion certificate carrying a unique reference ID and scannable QR code.",
     },
   ];
 
@@ -31,8 +31,9 @@ export default function WebinarsPage() {
             Webinars at <span className="kp-mark">Kp Interns.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-base sm:text-lg text-text-muted leading-relaxed">
-            Webinars will be listed on this page. Registration opens here as
-            soon as they are added.
+            Upcoming live workshops and interactive webinars will be published
+            right here. You can reserve your seat directly on this page as soon
+            as new sessions are announced.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">

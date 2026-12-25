@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import { resolveInternshipThumbnail, resolveCourseThumbnail } from "@/lib/internshipCover";
 
 function EligibleDepartmentsText({ department }) {
   const [expanded, setExpanded] = useState(false);
@@ -214,27 +215,11 @@ const FeaturedSpotlight = () => {
                   className="group flex flex-col rounded-2xl border border-border-main bg-bg-card overflow-hidden hover:border-brand-primary/50 hover:shadow-lg transition-all"
                 >
                   <div className="relative aspect-[16/9] bg-gradient-to-br from-[#3730a3] to-brand-primary overflow-hidden border-b border-border-main">
-                    {item.thumbnail ? (
-                      <img
-                        src={item.thumbnail}
-                        alt={item.title}
-                        className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      />
-                    ) : (
-                      <div className="h-full w-full p-6 flex flex-col justify-between text-white">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-bold">
-                            {item.domain || "Training"}
-                          </span>
-                          <span className="rounded-full bg-amber-400 px-3 py-1 text-xs font-extrabold text-indigo-950">
-                            {item.duration || "4 Weeks"}
-                          </span>
-                        </div>
-                        <h3 className="text-lg font-extrabold leading-snug line-clamp-2">
-                          {item.title}
-                        </h3>
-                      </div>
-                    )}
+                    <img
+                      src={resolveInternshipThumbnail(item)}
+                      alt={item.title}
+                      className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
                   </div>
 
                   <div className="flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4">
@@ -290,27 +275,11 @@ const FeaturedSpotlight = () => {
                   className="group flex flex-col rounded-2xl border border-border-main bg-bg-card overflow-hidden hover:border-brand-primary/50 hover:shadow-lg transition-all"
                 >
                   <div className="relative aspect-[16/9] bg-gradient-to-br from-[#1e1b4b] to-brand-primary overflow-hidden border-b border-border-main">
-                    {course.thumbnail ? (
-                      <img
-                        src={course.thumbnail}
-                        alt={course.title}
-                        className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      />
-                    ) : (
-                      <div className="h-full w-full p-6 flex flex-col justify-between text-white">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="rounded-full bg-white/15 px-3 py-1 text-xs font-bold">
-                            {course.department || "Technical"}
-                          </span>
-                          <span className="rounded-full bg-amber-400 px-3 py-1 text-xs font-extrabold text-indigo-950">
-                            {course.difficultyLevel || "Beginner"}
-                          </span>
-                        </div>
-                        <h3 className="text-lg font-extrabold leading-snug line-clamp-2">
-                          {course.title}
-                        </h3>
-                      </div>
-                    )}
+                    <img
+                      src={resolveCourseThumbnail(course)}
+                      alt={course.title}
+                      className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
                   </div>
 
                   <div className="flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4">

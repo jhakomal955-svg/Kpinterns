@@ -8,6 +8,7 @@ import {
   DEGREE_DEPARTMENT_MAP as DEPARTMENTS_BY_DEGREE,
   ALL_DEPARTMENTS,
 } from "@/lib/data/degreeDepartments.js";
+import { resolveInternshipThumbnail } from "@/lib/internshipCover";
 
 const DOMAINS_BY_DEPARTMENT = {
   "Computer Science & Engineering": [
@@ -623,19 +624,12 @@ export default function InternshipsPage() {
                       >
                       {/* Visual Header / Thumbnail */}
                       <div className="relative h-48 bg-gradient-to-br from-brand-secondary/20 via-brand-primary/20 to-brand-secondary/10 flex items-center justify-center overflow-hidden border-b border-border-main">
-                        {internship.thumbnail ? (
-                          <img
-                            src={internship.thumbnail}
-                            alt={internship.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-350"
-                            loading="lazy"
-                          />
-                        ) : (
-                          <>
-                            <div className="absolute inset-0 bg-brand-secondary/10 group-hover:scale-105 transition-transform duration-350"></div>
-                            <span className="text-5xl group-hover:-rotate-6 transition-transform duration-350 select-none">💼</span>
-                          </>
-                        )}
+                        <img
+                          src={resolveInternshipThumbnail(internship)}
+                          alt={internship.title}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-350"
+                          loading="lazy"
+                        />
 
                         {/* Badges Overlay */}
                         <div className="absolute top-4 left-4 flex flex-wrap gap-2 z-10">

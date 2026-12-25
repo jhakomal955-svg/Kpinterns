@@ -65,7 +65,15 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="bg-bg-card/95 backdrop-blur border-b border-border-main sticky top-0 z-50 transition-colors duration-200">
+      <header className="sticky top-0 z-50">
+        <div className="bg-[#fcd34d] text-[#0f172a] text-center text-xs sm:text-sm font-semibold py-1.5 px-4 border-b border-amber-400/60">
+          Our only official website is{" "}
+          <span className="font-bold underline underline-offset-2">
+            kpinterns.com
+          </span>
+          . Please register and pay only here.
+        </div>
+        <nav className="bg-bg-card/95 backdrop-blur border-b border-border-main transition-colors duration-200">
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 lg:px-[60px]">
         <div className="flex items-center justify-between h-16">
           
@@ -216,6 +224,7 @@ export default function Navbar() {
         </div>
       </div>
     </nav>
+    </header>
       <LogoutConfirmModal
         isOpen={isLogoutModalOpen}
         onClose={() => setIsLogoutModalOpen(false)}

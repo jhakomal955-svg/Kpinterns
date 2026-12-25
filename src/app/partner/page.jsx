@@ -3,10 +3,10 @@ import Link from "next/link";
 
 export default function PartnerPage() {
   const steps = [
-    { num: "01", title: "Choose your type", desc: "Read the page for colleges or for cybercafes and check that it fits you." },
-    { num: "02", title: "Sign up", desc: "Verify your email, pick College Partner or Cybercafe Partner and send the form." },
-    { num: "03", title: "We check and approve", desc: "Our team checks your details. You can sign in once your account is approved." },
-    { num: "04", title: "Start working", desc: "Sign in to your partner panel to register students, see your list and download it." },
+    { num: "01", title: "Select Your Role", desc: "Review whether the College Partner or Cybercafe Partner programme best matches your institution." },
+    { num: "02", title: "Create Your Profile", desc: "Confirm your email address, choose your partner category, and submit your onboarding details." },
+    { num: "03", title: "Account Verification", desc: "Our team reviews your submission and activates dashboard access once verified." },
+    { num: "04", title: "Manage Enrolments", desc: "Log in to your partner portal to enrol learners, monitor progress, and export records anytime." },
   ];
 
   return (
@@ -21,9 +21,9 @@ export default function PartnerPage() {
           <span className="kp-mark">together.</span>
         </h1>
         <p className="mt-4 max-w-2xl text-base sm:text-lg text-text-muted leading-relaxed">
-          Colleges and cybercafes can work with us through a partner account:
-          register students, keep track of them and download their details in
-          one place.
+          Educational institutions and local service centres can collaborate
+          with us via a dedicated partner portal—enrol learners, monitor their
+          status, and export student records from a single dashboard.
         </p>
 
         <div className="mt-8 flex flex-wrap gap-4">
@@ -50,13 +50,13 @@ export default function PartnerPage() {
               College partners
             </h2>
             <p className="mt-2 text-sm text-text-muted">
-              For a college that sends its students to KpInterns for training
-              and internship credits.
+              Built for universities and colleges coordinating batch-wide
+              industrial training and academic internship credits.
             </p>
             <ul className="mt-5 space-y-2.5 text-sm text-text-main">
-              <li>✓ Upload your student list once; academic details fill in for them</li>
-              <li>✓ See, edit and download your students&apos; details</li>
-              <li>✓ Mark a finished batch as complete and request corrected certificates</li>
+              <li>✓ Import your student roster once to auto-populate academic profiles</li>
+              <li>✓ View, update, and export enrolled learner records effortlessly</li>
+              <li>✓ Confirm completed cohorts and raise certificate correction requests</li>
             </ul>
             <Link
               href="/admin/auth/college-admin"
@@ -74,13 +74,13 @@ export default function PartnerPage() {
               Cybercafe partners
             </h2>
             <p className="mt-2 text-sm text-text-muted">
-              For a cybercafe or service centre that fills in registration forms
-              for students who walk in.
+              Tailored for cybercafes and facilitation centres assisting walk-in
+              students with their programme applications.
             </p>
             <ul className="mt-5 space-y-2.5 text-sm text-text-main">
-              <li>✓ Register students from your own partner account</li>
-              <li>✓ Every student you register is added to your list</li>
-              <li>✓ Search, edit and download your students&apos; details</li>
+              <li>✓ Submit student registrations directly from your partner workspace</li>
+              <li>✓ Automatically track every learner you have enrolled in one list</li>
+              <li>✓ Filter, update, and download student records whenever needed</li>
             </ul>
             <Link
               href="/admin/auth/cybercafe-partner"

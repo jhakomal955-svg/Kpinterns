@@ -13,7 +13,7 @@ export async function verifyRazorpayPayment({
   expectedAmountRupees = 0,
 }) {
   const keySecret = (process.env.RAZORPAY_KEY_SECRET || "").trim();
-  const keyId = (process.env.RAZORPAY_KEY_ID || "").trim();
+  const keyId = (process.env.RAZORPAY_KEY_ID || process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID || "").trim();
 
   if (!keySecret) {
     return { verified: false, status: 500, error: "Razorpay server secret not configured" };
@@ -48,7 +48,13 @@ export async function verifyRazorpayPayment({
   if (keyId) {
     try {
       const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });
-      const payment = await razorpay.payments.fetch(paymentId);
+      let payment = await razorpay.payments.fetch(paymentId);
+
+      // On mobile UPI intent, status can briefly be "created" right as the user returns to the browser
+      if (payment && payment.status === "created") {
+        await new Promise((resolve) => setTimeout(resolve, 1500));
+        payment = await razorpay.payments.fetch(paymentId);
+      }
 
       const isPaidStatus = payment && (payment.status === "captured" || payment.status === "authorized");
       const orderMatches = !orderId || !payment?.order_id || payment.order_id === orderId;

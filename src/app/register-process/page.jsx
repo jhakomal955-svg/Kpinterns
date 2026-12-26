@@ -991,9 +991,9 @@ export default function PartnerStudentPortalPage() {
                   ...(data.token ? { "Authorization": `Bearer ${data.token}` } : {}),
                 },
                 body: JSON.stringify({
-                  razorpay_order_id: response.razorpay_order_id,
+                  razorpay_order_id: response.razorpay_order_id || data.orderId,
                   razorpay_payment_id: response.razorpay_payment_id,
-                  razorpay_signature: response.razorpay_signature,
+                  razorpay_signature: response.razorpay_signature || "",
                   type: "internship",
                   itemId: selectedInternship,
                   userId: data.user?._id,

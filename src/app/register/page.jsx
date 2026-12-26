@@ -801,8 +801,8 @@ export default function RegisterPage() {
         handler: async function (response) {
           const paymentInfo = {
             razorpay_payment_id: response.razorpay_payment_id,
-            razorpay_order_id: response.razorpay_order_id,
-            razorpay_signature: response.razorpay_signature,
+            razorpay_order_id: response.razorpay_order_id || orderData.orderId,
+            razorpay_signature: response.razorpay_signature || "",
             type: purchaseType,
             itemId: finalItemId,
             amount: typeof orderData.amount === "number" ? orderData.amount : payableAmount,

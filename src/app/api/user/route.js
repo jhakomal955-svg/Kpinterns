@@ -20,6 +20,7 @@ import { generatePaymentReceipt } from "@/lib/pdfGenerator";
 import { uploadBufferToCloudinary } from "@/lib/cloudinary";
 import { syncUserProgressAndStatus } from "@/lib/progressSync";
 import { calculateEndDate } from "@/lib/dateUtils";
+import { verifyRazorpayPayment } from "@/lib/razorpayVerify";
 
 
 function calculateCourseEndDate(startDate, accessDuration) {
@@ -503,27 +504,24 @@ export async function POST(request) {
         resolvedType = "course";
         resolvedPrice = price;
 
-        // Verify payment if price > 0
+        // Verify payment if price > 0 (with Razorpay API fallback for mobile UPI flows)
         if (price > 0) {
-          if (!paymentDetails?.razorpay_payment_id || !paymentDetails?.razorpay_order_id || !paymentDetails?.razorpay_signature) {
+          const verification = await verifyRazorpayPayment({
+            razorpay_payment_id: paymentDetails?.razorpay_payment_id,
+            razorpay_order_id: paymentDetails?.razorpay_order_id,
+            razorpay_signature: paymentDetails?.razorpay_signature,
+            expectedAmountRupees: price,
+          });
+          if (!verification.verified) {
             return Response.json(
-              { error: "Payment verification details are required to enroll in this course" },
-              { status: 400 }
+              {
+                error:
+                  verification.status === 400 && !paymentDetails?.razorpay_payment_id
+                    ? "Payment verification details are required to enroll in this course"
+                    : verification.error,
+              },
+              { status: verification.status || 400 }
             );
-          }
-
-          const keySecret = process.env.RAZORPAY_KEY_SECRET;
-          if (!keySecret) {
-            return Response.json({ error: "Razorpay server secret not configured" }, { status: 500 });
-          }
-
-          const generatedSignature = crypto
-            .createHmac("sha256", keySecret)
-            .update(`${paymentDetails.razorpay_order_id}|${paymentDetails.razorpay_payment_id}`)
-            .digest("hex");
-
-          if (generatedSignature !== paymentDetails.razorpay_signature) {
-            return Response.json({ error: "Invalid payment signature verification failed" }, { status: 400 });
           }
         }
 
@@ -629,27 +627,24 @@ export async function POST(request) {
         resolvedType = "internship";
         resolvedPrice = price;
 
-        // Verify payment if price > 0
+        // Verify payment if price > 0 (with Razorpay API fallback for mobile UPI flows)
         if (price > 0) {
-          if (!paymentDetails?.razorpay_payment_id || !paymentDetails?.razorpay_order_id || !paymentDetails?.razorpay_signature) {
+          const verification = await verifyRazorpayPayment({
+            razorpay_payment_id: paymentDetails?.razorpay_payment_id,
+            razorpay_order_id: paymentDetails?.razorpay_order_id,
+            razorpay_signature: paymentDetails?.razorpay_signature,
+            expectedAmountRupees: price,
+          });
+          if (!verification.verified) {
             return Response.json(
-              { error: "Payment verification details are required to register for this internship" },
-              { status: 400 }
+              {
+                error:
+                  verification.status === 400 && !paymentDetails?.razorpay_payment_id
+                    ? "Payment verification details are required to register for this internship"
+                    : verification.error,
+              },
+              { status: verification.status || 400 }
             );
-          }
-
-          const keySecret = process.env.RAZORPAY_KEY_SECRET;
-          if (!keySecret) {
-            return Response.json({ error: "Razorpay server secret not configured" }, { status: 500 });
-          }
-
-          const generatedSignature = crypto
-            .createHmac("sha256", keySecret)
-            .update(`${paymentDetails.razorpay_order_id}|${paymentDetails.razorpay_payment_id}`)
-            .digest("hex");
-
-          if (generatedSignature !== paymentDetails.razorpay_signature) {
-            return Response.json({ error: "Invalid payment signature verification failed" }, { status: 400 });
           }
         }
 
